@@ -1,0 +1,4067 @@
+{
+  "common": {
+    "Metadata": {
+      "siteName": "QunexTech",
+      "title": "QunexTech | Software, Cloud & AI Solutions",
+      "description": "We design and build software, modernize cloud infrastructure, and automate the work that slows teams down.",
+      "images": {
+        "studio": "/images/photos/engineering-team.webp",
+        "cloud": "/images/photos/server-room.webp",
+        "workshop": "/images/photos/team-workshop.webp"
+      },
+      "language": "en",
+      "titleTemplate": "%s | {siteName}"
+    },
+    "Header": {
+      "variants": {
+        "QunexTechHeader1": {
+          "logo": "/images/qunex-logo.webp",
+          "logoAlt": "QunexTech IT Solutions",
+          "navigation": [
+            {
+              "label": "Home",
+              "url": "/"
+            },
+            {
+              "label": "Company",
+              "url": "/about",
+              "overview": {
+                "label": "Company overview",
+                "url": "/about"
+              },
+              "children": [
+                {
+                  "title": "Company",
+                  "links": [
+                    {
+                      "label": "About us",
+                      "url": "/about"
+                    },
+                    {
+                      "label": "Why choose us",
+                      "url": "/why-choose-us"
+                    },
+                    {
+                      "label": "Our team",
+                      "url": "/team"
+                    },
+                    {
+                      "label": "Careers",
+                      "url": "/careers"
+                    },
+                    {
+                      "label": "Awards",
+                      "url": "/awards"
+                    },
+                    {
+                      "label": "Testimonials",
+                      "url": "/testimonials"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Services",
+              "url": "/services",
+              "overview": {
+                "label": "Explore all services",
+                "url": "/services"
+              },
+              "children": [
+                {
+                  "title": "Services",
+                  "links": [
+                    {
+                      "label": "Software Development",
+                      "url": "/services/software-development"
+                    },
+                    {
+                      "label": "Cloud & DevOps",
+                      "url": "/services/cloud-devops"
+                    },
+                    {
+                      "label": "AI & Automation",
+                      "url": "/services/ai-automation"
+                    },
+                    {
+                      "label": "Mobile App Development",
+                      "url": "/services/mobile-app-development"
+                    },
+                    {
+                      "label": "UI/UX Design",
+                      "url": "/services/ui-ux-design"
+                    },
+                    {
+                      "label": "IT Consulting",
+                      "url": "/services/it-consulting"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "label": "Industries",
+              "url": "/industries"
+            },
+            {
+              "label": "Portfolio",
+              "url": "/portfolio"
+            },
+            {
+              "label": "Blog",
+              "url": "/blog"
+            },
+            {
+              "label": "Contact",
+              "url": "/contact"
+            }
+          ],
+          "cta": {
+            "label": "Request a quote",
+            "url": "/request-quote"
+          }
+        }
+      }
+    },
+    "Footer": {
+      "variants": {
+        "QunexTechFooter1": {
+          "aboutTitle": "About our company",
+          "callLabel": "Have a project in mind?",
+          "columns": [
+            {
+              "title": "Company",
+              "links": [
+                {
+                  "label": "About us",
+                  "url": "/about"
+                },
+                {
+                  "label": "Why choose us",
+                  "url": "/why-choose-us"
+                },
+                {
+                  "label": "Our team",
+                  "url": "/team"
+                },
+                {
+                  "label": "Careers",
+                  "url": "/careers"
+                },
+                {
+                  "label": "Awards",
+                  "url": "/awards"
+                },
+                {
+                  "label": "Testimonials",
+                  "url": "/testimonials"
+                }
+              ]
+            },
+            {
+              "title": "Services",
+              "links": [
+                {
+                  "label": "Software Development",
+                  "url": "/services/software-development"
+                },
+                {
+                  "label": "Cloud & DevOps",
+                  "url": "/services/cloud-devops"
+                },
+                {
+                  "label": "AI & Automation",
+                  "url": "/services/ai-automation"
+                },
+                {
+                  "label": "Mobile App Development",
+                  "url": "/services/mobile-app-development"
+                },
+                {
+                  "label": "UI/UX Design",
+                  "url": "/services/ui-ux-design"
+                },
+                {
+                  "label": "IT Consulting",
+                  "url": "/services/it-consulting"
+                }
+              ]
+            }
+          ],
+          "explore": [
+            {
+              "label": "Industries",
+              "url": "/industries"
+            },
+            {
+              "label": "Portfolio",
+              "url": "/portfolio"
+            },
+            {
+              "label": "Blog",
+              "url": "/blog"
+            },
+            {
+              "label": "FAQs",
+              "url": "/faq"
+            }
+          ],
+          "copyright": "QunexTech. All rights reserved.",
+          "bottomLinks": [
+            {
+              "label": "Privacy policy",
+              "url": "/privacy-policy"
+            },
+            {
+              "label": "Terms & conditions",
+              "url": "/terms-conditions"
+            },
+            {
+              "label": "Sitemap",
+              "url": "/sitemap"
+            }
+          ],
+          "description": "Software, cloud and AI solutions for the way you work. We help teams plan, build, and support the software they depend on.",
+          "poweredBy": {
+            "prefix": "Powered by",
+            "label": "Lestow",
+            "url": "https://www.lestow.com/"
+          },
+          "contact": {
+            "email": "info@xyz.com",
+            "careersEmail": "info@xyz.com",
+            "phone": "+1 000 000 0000",
+            "phoneHref": "tel:+10000000000",
+            "whatsapp": "",
+            "whatsappMessage": "Hi QunexTech, I’d like to discuss a project.",
+            "address": [
+              "",
+              "123 Main St, New York, NY, USA"
+            ],
+            "mapUrl": "https://www.google.com/maps/search/?api=1&query=Sector+62+Noida",
+            "hours": [
+              {
+                "days": "Monday – Friday",
+                "time": "9:30 AM – 6:30 PM"
+              },
+              {
+                "days": "Saturday",
+                "time": "10:00 AM – 2:00 PM"
+              },
+              {
+                "days": "Sunday",
+                "time": "Closed"
+              }
+            ]
+          }
+        }
+      }
+    },
+    "UI": {
+      "labels": {
+        "breadcrumb": "Breadcrumb",
+        "home": "Home",
+        "skip": "Skip to content",
+        "menu": "Toggle navigation",
+        "notFound": "Page not found",
+        "mainNavigation": "Main navigation"
+      },
+      "notFound": {
+        "statusCode": "404",
+        "description": "The page you’re looking for may have moved or no longer exists.",
+        "backToHome": "Back to home"
+      },
+      "links": {
+        "home": "/",
+        "team": "/team",
+        "services": "/services",
+        "contact": "/contact",
+        "blog": "/blog",
+        "about": "/about",
+        "quote": "/request-quote",
+        "faq": "/faq",
+        "careers": "/careers",
+        "industries": "/industries",
+        "portfolio": "/portfolio"
+      },
+      "home": {
+        "pauseHeroPhotos": "Pause hero photos",
+        "serviceCount": "Technology services, from design to cloud operations",
+        "stageCount": "Delivery stages with review points you control",
+        "engagementCount": "Flexible ways to work together",
+        "learnMoreAbout": "Find out more about {service}",
+        "findOutMore": "Find out more",
+        "deliverySummaryBefore": "Every project includes ",
+        "deliverySummaryAfter": " clear stages, from discovery to handover.",
+        "meetTheWholeTeam": "Meet the whole team",
+        "solutionExamples": "Solution examples"
+      },
+      "shared": {
+        "ourServices": "Our services",
+        "contactUs": "Contact us",
+        "deliveryStages": "Delivery stages",
+        "howWeWork": "How we work",
+        "deliveryTitle": "A clear path from idea to launch.",
+        "blog": "Blog",
+        "teamAttribution": "— QunexTech team",
+        "recentPosts": "Recent posts",
+        "categories": "Categories",
+        "company": "Company",
+        "startProject": "Start a project",
+        "coreServices": "Core services",
+        "faq": "FAQs",
+        "hiringProcess": "Hiring process",
+        "careers": "Careers",
+        "ourApproach": "Our approach",
+        "industries": "Industries",
+        "portfolio": "Portfolio",
+        "home": "Home",
+        "contact": "Contact",
+        "services": "Services",
+        "requestQuote": "Request a quote",
+        "getInTouch": "Get in touch",
+        "howCanWeHelp": "How can we help?",
+        "helpDescription": "Tell us about your project and we’ll reply with next steps.",
+        "viewAllArticles": "View all articles",
+        "stepLabel": "Step {number}"
+      },
+      "about": {
+        "technologyServices": "Technology services",
+        "industriesSupported": "Industries supported",
+        "engagementCount": "Ways to work together",
+        "engagements": "Engagements",
+        "engagementsTitle": "Ways to work together.",
+        "chooseTheSupportYouNeed": "Choose the support you need"
+      },
+      "blog": {
+        "topicsWeCover": "Topics we cover",
+        "exploreByCategory": "Explore by category.",
+        "blogDetails": "Blog details",
+        "quickChecklist": "Quick checklist",
+        "relatedTags": "Related tags:",
+        "talkToUs": "Talk to us",
+        "moreArticles": "More articles",
+        "previous": "Previous",
+        "next": "Next",
+        "keepReading": "Keep reading",
+        "relatedArticles": "Related articles.",
+        "questionsCallToAction": "Have a question these articles don’t answer?"
+      },
+      "blogSearch": {
+        "categoryPrefix": " in ",
+        "clear": "Clear",
+        "noResults": "No articles match your search.",
+        "search": "Search",
+        "searchArticles": "Search articles",
+        "searchHere": "Search here...",
+        "tags": "Tags",
+        "resultCountSingle": "{count} article",
+        "resultCountPlural": "{count} articles",
+        "queryMatch": " matching “{query}”"
+      },
+      "company": {
+        "ourDifference": "Our difference",
+        "comparison": "Comparison",
+        "comparisonDescription": "What you can expect from us compared with a typical outsourced project.",
+        "whatYouGet": "What you get",
+        "yes": "Yes",
+        "no": "No",
+        "industriesServed": "Industries served",
+        "seniorSpecialists": "Senior specialists",
+        "ourCommitments": "Our commitments",
+        "promisesWeKeepOnEveryProject": "Promises we keep on every project.",
+        "commonQuestionsBeforeWeStart": "Common questions before we start.",
+        "seeAllFaqs": "See all FAQs",
+        "differenceTitle": "Six reasons teams choose QunexTech."
+      },
+      "team": {
+        "thisCouldBeYou": "This could be you",
+        "careersDescription": "We’re hiring designers, engineers, and cloud specialists.",
+        "viewOpenRoles": "View open roles",
+        "howWereOrganized": "How we’re organized",
+        "threeDisciplinesOneTeam": "Three disciplines, one team.",
+        "ourValues": "Our values",
+        "whatGuidesTheWayWeWork": "What guides the way we work.",
+        "wantToBuildWithThisTeam": "Want to build with this team?",
+        "socialProfileLabel": "{name} on {platform}"
+      },
+      "careers": {
+        "seeOpenPositions": "See open positions",
+        "benefits": "Benefits",
+        "whyYoullEnjoyWorkingHere": "Why you’ll enjoy working here.",
+        "openPositions": "Open positions",
+        "openingsCount": "{count} roles open right now.",
+        "openingsDescription": "Click a role to see the full description and apply.",
+        "simpleRespectfulAndQuick": "Simple, respectful, and quick.",
+        "generalApplication": "General application",
+        "dontSeeTheRightRole": "Don’t see the right role?",
+        "generalApplicationDescription": "Introduce yourself anyway. We keep strong applications on file for upcoming projects."
+      },
+      "job": {
+        "department": "Department",
+        "jobType": "Job type",
+        "location": "Location",
+        "experience": "Experience",
+        "aboutTheRole": "About the role",
+        "whatYoullDo": "What you’ll do",
+        "whatWereLookingFor": "What we’re looking for",
+        "niceToHave": "Nice to have",
+        "whatWeOffer": "What we offer",
+        "offerDescription": "Everything you need to do great work and keep growing.",
+        "applyForThisRole": "Apply for this role",
+        "jobOverview": "Job overview",
+        "applyNow": "Apply now",
+        "otherOpenings": "Other openings",
+        "lifeAtQunextech": "Life at QunexTech",
+        "benefitsThatComeWithTheRole": "Benefits that come with the role.",
+        "whatHappensAfterYouApply": "What happens after you apply."
+      },
+      "awards": {
+        "industryAwards": "Industry awards",
+        "awardCategories": "Award categories",
+        "yearsOfMilestones": "Years of milestones",
+        "ourAwards": "Our awards",
+        "recognitionForOurWork": "Recognition for our work.",
+        "ourStandards": "Our standards",
+        "thePracticesBehindTheRecognition": "The practices behind the recognition.",
+        "milestones": "Milestones",
+        "ourJourneySoFar": "Our journey so far."
+      },
+      "testimonials": {
+        "averageRatingLabel": "Average rating {rating} out of 5",
+        "ratingSummaryBefore": "Average rating from ",
+        "ratingSummaryAfter": " client reviews",
+        "reviews": "Reviews",
+        "inOurClientsWords": "In our clients’ words.",
+        "ratingLabel": "{rating} out of 5",
+        "whyClientsStay": "Why clients stay",
+        "whatWorkingWithUsLooksLike": "What working with us looks like.",
+        "callToAction": "Ready to become our next success story?"
+      },
+      "industries": {
+        "industriesWeServe": "Industries we serve",
+        "solutionsForEverySector": "Solutions for every sector.",
+        "explore": "Explore",
+        "howWeAdaptToYourIndustry": "How we adapt to your industry.",
+        "dontSeeYourIndustryLetsTalk": "Don’t see your industry? Let’s talk.",
+        "commonChallenges": "Common challenges",
+        "howWeHelp": "How we help",
+        "relevantServices": "Relevant services",
+        "projectCallToAction": "Building for {industry}?",
+        "detailProcessTitle": "A proven path, adapted to your sector."
+      },
+      "portfolio": {
+        "ourWork": "Our work",
+        "examplesDescription": "These examples show how we approach common challenges. They are concepts and reference architectures, not client case studies.",
+        "howEveryProjectTakesShape": "How every project takes shape.",
+        "type": "Type",
+        "category": "Category",
+        "service": "Service",
+        "focus": "Focus",
+        "overview": "Overview",
+        "challengeApproach": "Challenge & approach",
+        "whatItDelivers": "What it delivers",
+        "tags": "Tags:",
+        "discussASimilarProject": "Discuss a similar project",
+        "moreProjects": "More projects",
+        "previousProject": "Previous project",
+        "nextProject": "Next project",
+        "moreWork": "More work",
+        "exploreOtherProjects": "Explore other projects.",
+        "callToAction": "Have a project like these in mind?",
+        "examplesTitle": "Concepts, prototypes and reference builds."
+      },
+      "portfolioFilter": {
+        "viewAll": "View all",
+        "filterProjects": "Filter projects"
+      },
+      "contact": {
+        "visitUs": "Visit us",
+        "getDirections": "Get directions",
+        "callUs": "Call us",
+        "phoneHours": "Mon–Fri, 9:30 AM – 6:30 PM",
+        "callNow": "Call now",
+        "emailUs": "Email us",
+        "sendAnEmail": "Send an email",
+        "workingHours": "Working hours",
+        "contactDetails": "Contact details",
+        "wereEasyToReach": "We’re easy to reach.",
+        "mapLabel": "Map showing {address}",
+        "otherWaysToConnect": "Other ways to connect",
+        "findTheRightNextStep": "Find the right next step.",
+        "beforeYouGetInTouch": "Before you get in touch."
+      },
+      "faq": {
+        "faqCategories": "FAQ categories",
+        "stillHaveQuestions": "Still have questions?",
+        "talkToARealPerson": "Talk to a real person.",
+        "responseTime": "We reply to every message within one business day."
+      },
+      "resources": {
+        "whatHappensNext": "What happens next",
+        "engagementOptions": "Engagement options",
+        "chooseHowWeWorkTogether": "Choose how we work together.",
+        "ourProcess": "Our process",
+        "fromFirstCallToLaunch": "From first call to launch.",
+        "pricingQuestions": "Pricing questions",
+        "howBudgetsAndContractsWork": "How budgets and contracts work."
+      },
+      "legal": {
+        "onThisPage": "On this page",
+        "lastUpdated": "Last updated:",
+        "questions": "Questions?",
+        "contactUsAboutThisPolicy": "Contact us about this policy."
+      },
+      "sitemap": {
+        "mainPages": "Main pages",
+        "helpLegal": "Help & legal",
+        "allPages": "All pages",
+        "everythingOnOurWebsite": "Everything on our website.",
+        "cantFindWhatYouNeed": "Can’t find what you need?"
+      },
+      "services": {
+        "learnMore": "Learn more",
+        "questionsAboutWorkingWithUs": "Questions about working with us.",
+        "cantFindWhatYouNeed": "Can’t find what you need?",
+        "whyItHelps": "Why it helps",
+        "whatYouReceive": "What you receive",
+        "deliverablesDescription": "Every engagement ends with assets your team can own, use, and build on.",
+        "frequentlyAskedQuestions": "Frequently asked questions",
+        "relatedWork": "Related work",
+        "howWeDeliver": "How we deliver",
+        "fromFirstConversationToLaunch": "From first conversation to launch.",
+        "projectCallToAction": "Planning a {service} project?"
+      }
+    },
+    "Seo": {
+      "home": {
+        "title": "Home",
+        "description": "We design and build software, modernize cloud infrastructure, and automate the work that slows teams down."
+      },
+      "about": {
+        "title": "About us",
+        "description": "Design, engineering, and delivery for businesses building new products or improving existing systems."
+      },
+      "why-choose-us": {
+        "title": "Why choose us",
+        "description": "Work with a team that keeps priorities, delivery decisions, and handover visible throughout the project."
+      },
+      "team": {
+        "title": "Our team",
+        "description": "Meet the designers, engineers, and delivery specialists who build with QunexTech."
+      },
+      "careers": {
+        "title": "Careers",
+        "description": "Grow your career building software, cloud, and AI solutions with a small, senior team."
+      },
+      "awards": {
+        "title": "Awards",
+        "description": "Awards and milestones that reflect the quality of our work and the trust of our clients."
+      },
+      "testimonials": {
+        "title": "Testimonials",
+        "description": "What clients say about working with QunexTech."
+      },
+      "faq": {
+        "title": "FAQs",
+        "description": "Answers to common questions about working with QunexTech."
+      },
+      "contact": {
+        "title": "Contact us",
+        "description": "Tell us what you’re working on or ask us about our services."
+      },
+      "request-quote": {
+        "title": "Request a quote",
+        "description": "Share the details of your project so we can understand the scope and discuss the next step."
+      },
+      "services": {
+        "title": "Our services",
+        "description": "Software, cloud, and automation services for new products and the systems your teams already depend on."
+      },
+      "industries": {
+        "title": "Industries",
+        "description": "Build tools that fit the operations, users, and constraints of your industry."
+      },
+      "portfolio": {
+        "title": "Our portfolio",
+        "description": "Explore sample solutions across software, cloud infrastructure, and AI automation."
+      },
+      "blog": {
+        "title": "Our blog",
+        "description": "Practical ideas on software delivery, infrastructure, and automation."
+      },
+      "privacy-policy": {
+        "title": "Privacy policy",
+        "description": "How we use the information you submit through this website."
+      },
+      "terms-conditions": {
+        "title": "Terms & conditions",
+        "description": "General information about using the QunexTech website."
+      },
+      "sitemap": {
+        "title": "Sitemap",
+        "description": "Find services, company information, resources, and contact pages."
+      }
+    },
+    "Forms": {
+      "labels": {
+        "name": "Full name",
+        "email": "Email address",
+        "phone": "Phone number",
+        "company": "Company",
+        "optional": "optional",
+        "kind": "Area of interest",
+        "select": "Select an option",
+        "resume": "Résumé or portfolio URL",
+        "role": "Position",
+        "service": "Service",
+        "budget": "Project budget",
+        "timeline": "Timeline",
+        "message": "Message",
+        "honeypot": "Website",
+        "privacy": "Privacy policy",
+        "success": "Your email app should open with your message ready to send. If it doesn’t, email us directly at"
+      },
+      "contact": {
+        "button": "Send message",
+        "message": "How can we help?",
+        "subject": "Website inquiry"
+      },
+      "quote": {
+        "button": "Request a quote",
+        "message": "Tell us what you want to build, the problem it should solve, and your timeline.",
+        "subject": "Quote request",
+        "budgets": [
+          "Under $5,000",
+          "$5,000–$15,000",
+          "$15,000–$50,000",
+          "$50,000+",
+          "To be discussed"
+        ],
+        "timelines": [
+          "As soon as possible",
+          "Within 1 month",
+          "1–3 months",
+          "3+ months",
+          "Not sure yet"
+        ]
+      },
+      "career": {
+        "button": "Send application",
+        "message": "Tell us about your experience and the kind of work you want to do.",
+        "subject": "Job application",
+        "options": [
+          "Engineering",
+          "Design",
+          "Cloud",
+          "Delivery",
+          "Other"
+        ],
+        "resumePlaceholder": "https://"
+      },
+      "privacyHref": "/privacy-policy",
+      "emailSubject": "{subject} from {name}",
+      "emailSubjectWithRole": "{subject} — {role} from {name}"
+    }
+  },
+  "categories": {
+    "QunexTech": {
+      "templateComponents": {
+        "template-1": {
+          "shared": {
+            "Header": "QunexTechHeader1",
+            "Footer": "QunexTechFooter1"
+          },
+          "pages": {
+            "home": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechHomePageBanner1"
+                },
+                {
+                  "key": "HomeHero",
+                  "component": "QunexTechHomeHero1"
+                },
+                {
+                  "key": "HomeAbout",
+                  "component": "QunexTechHomeAbout1"
+                },
+                {
+                  "key": "HomeServices",
+                  "component": "QunexTechHomeServices1"
+                },
+                {
+                  "key": "HomeProcess",
+                  "component": "QunexTechHomeProcess1"
+                },
+                {
+                  "key": "HomeTeam",
+                  "component": "QunexTechHomeTeam1"
+                },
+                {
+                  "key": "HomeProjects",
+                  "component": "QunexTechHomeProjects1"
+                },
+                {
+                  "key": "HomeTechnologies",
+                  "component": "QunexTechHomeTechnologies1"
+                },
+                {
+                  "key": "HomeBlog",
+                  "component": "QunexTechHomeBlog1"
+                },
+                {
+                  "key": "ServiceListing",
+                  "component": "QunexTechServiceListing1"
+                },
+                {
+                  "key": "Process",
+                  "component": "QunexTechProcess1"
+                },
+                {
+                  "key": "Technologies",
+                  "component": "QunexTechTechnologies1"
+                },
+                {
+                  "key": "ProjectListing",
+                  "component": "QunexTechProjectListing1"
+                },
+                {
+                  "key": "ArticleListing",
+                  "component": "QunexTechArticleListing1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ]
+            },
+            "about": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechAboutPageBanner1"
+                },
+                {
+                  "key": "AboutIntro",
+                  "component": "QunexTechAboutIntro1"
+                },
+                {
+                  "key": "AboutMission",
+                  "component": "QunexTechAboutMission1"
+                },
+                {
+                  "key": "AboutExpertise",
+                  "component": "QunexTechAboutExpertise1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ]
+            },
+            "why-choose-us": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechWhyChooseUsPageBanner1"
+                },
+                {
+                  "key": "WhyChooseUsIntro",
+                  "component": "QunexTechWhyChooseUsIntro1"
+                },
+                {
+                  "key": "WhyChooseUsReasons",
+                  "component": "QunexTechWhyChooseUsReasons1"
+                },
+                {
+                  "key": "WhyChooseUsComparison",
+                  "component": "QunexTechWhyChooseUsComparison1"
+                },
+                {
+                  "key": "WhyChooseUsCommitments",
+                  "component": "QunexTechWhyChooseUsCommitments1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ]
+            },
+            "team": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechTeamPageBanner1"
+                },
+                {
+                  "key": "TeamIntro",
+                  "component": "QunexTechTeamIntro1"
+                },
+                {
+                  "key": "TeamMembers",
+                  "component": "QunexTechTeamMembers1"
+                },
+                {
+                  "key": "TeamDisciplines",
+                  "component": "QunexTechTeamDisciplines1"
+                },
+                {
+                  "key": "TeamValues",
+                  "component": "QunexTechTeamValues1"
+                },
+                {
+                  "key": "TeamDetail",
+                  "component": "QunexTechTeamDetail1"
+                },
+                {
+                  "key": "TeamPhotoLabel",
+                  "component": "QunexTechTeamPhotoLabel1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ]
+            },
+            "careers": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechCareersPageBanner1"
+                },
+                {
+                  "key": "CareersIntro",
+                  "component": "QunexTechCareersIntro1"
+                },
+                {
+                  "key": "CareersBenefits",
+                  "component": "QunexTechCareersBenefits1"
+                },
+                {
+                  "key": "CareersHiring",
+                  "component": "QunexTechCareersHiring1"
+                },
+                {
+                  "key": "CareersJobs",
+                  "component": "QunexTechCareersJobs1"
+                },
+                {
+                  "key": "CareersOffer",
+                  "component": "QunexTechCareersOffer1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ]
+            },
+            "awards": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechAwardsPageBanner1"
+                },
+                {
+                  "key": "AwardsIntro",
+                  "component": "QunexTechAwardsIntro1"
+                },
+                {
+                  "key": "AwardsAwards",
+                  "component": "QunexTechAwardsAwards1"
+                },
+                {
+                  "key": "AwardsStandards",
+                  "component": "QunexTechAwardsStandards1"
+                },
+                {
+                  "key": "AwardsMilestones",
+                  "component": "QunexTechAwardsMilestones1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ]
+            },
+            "testimonials": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechTestimonialsPageBanner1"
+                },
+                {
+                  "key": "TestimonialsIntro",
+                  "component": "QunexTechTestimonialsIntro1"
+                },
+                {
+                  "key": "TestimonialsItems",
+                  "component": "QunexTechTestimonialsItems1"
+                },
+                {
+                  "key": "TestimonialsOutcomes",
+                  "component": "QunexTechTestimonialsOutcomes1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ]
+            },
+            "faq": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechFaqPageBanner1"
+                },
+                {
+                  "key": "FaqIntro",
+                  "component": "QunexTechFaqIntro1"
+                },
+                {
+                  "key": "FaqGroups",
+                  "component": "QunexTechFaqGroups1"
+                },
+                {
+                  "key": "Faq",
+                  "component": "QunexTechFaq1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ]
+            },
+            "contact": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechContactPageBanner1"
+                },
+                {
+                  "key": "ContactIntro",
+                  "component": "QunexTechContactIntro1"
+                },
+                {
+                  "key": "ContactOptions",
+                  "component": "QunexTechContactOptions1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ]
+            },
+            "request-quote": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechRequestQuotePageBanner1"
+                },
+                {
+                  "key": "RequestQuoteIntro",
+                  "component": "QunexTechRequestQuoteIntro1"
+                },
+                {
+                  "key": "RequestQuoteNext",
+                  "component": "QunexTechRequestQuoteNext1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ]
+            },
+            "services": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechServicesPageBanner1"
+                },
+                {
+                  "key": "ServicesAbout",
+                  "component": "QunexTechServicesAbout1"
+                },
+                {
+                  "key": "ServicesList",
+                  "component": "QunexTechServicesList1"
+                },
+                {
+                  "key": "ServiceListing",
+                  "component": "QunexTechServiceListing1"
+                },
+                {
+                  "key": "Engagements",
+                  "component": "QunexTechEngagements1"
+                },
+                {
+                  "key": "Process",
+                  "component": "QunexTechProcess1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ]
+            },
+            "industries": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechIndustriesPageBanner1"
+                },
+                {
+                  "key": "IndustriesIntro",
+                  "component": "QunexTechIndustriesIntro1"
+                },
+                {
+                  "key": "IndustryListing",
+                  "component": "QunexTechIndustryListing1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ]
+            },
+            "portfolio": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechPortfolioPageBanner1"
+                },
+                {
+                  "key": "ProjectListing",
+                  "component": "QunexTechProjectListing1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ]
+            },
+            "blog": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechBlogPageBanner1"
+                },
+                {
+                  "key": "ArticleListing",
+                  "component": "QunexTechArticleListing1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ]
+            },
+            "privacy-policy": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechPrivacyPolicyPageBanner1"
+                },
+                {
+                  "key": "Policies",
+                  "component": "PrivacyPolicy"
+                }
+              ]
+            },
+            "terms-conditions": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechTermsConditionsPageBanner1"
+                },
+                {
+                  "key": "Policies",
+                  "component": "TermsPolicy"
+                }
+              ]
+            },
+            "sitemap": {
+              "components": [
+                {
+                  "key": "PageBanner",
+                  "component": "QunexTechSitemapPageBanner1"
+                }
+              ]
+            },
+            "service-detail": {
+              "components": [
+                {
+                  "key": "ServiceListing",
+                  "component": "QunexTechServiceListing1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ],
+              "expand": "ServiceListing.services"
+            },
+            "industry-detail": {
+              "components": [
+                {
+                  "key": "IndustryListing",
+                  "component": "QunexTechIndustryListing1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ],
+              "expand": "IndustryListing.industries"
+            },
+            "project-detail": {
+              "components": [
+                {
+                  "key": "ProjectListing",
+                  "component": "QunexTechProjectListing1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ],
+              "expand": "ProjectListing.projects"
+            },
+            "article-detail": {
+              "components": [
+                {
+                  "key": "ArticleListing",
+                  "component": "QunexTechArticleListing1"
+                },
+                {
+                  "key": "Cta",
+                  "component": "QunexTechCta1"
+                }
+              ],
+              "expand": "ArticleListing.posts"
+            },
+            "team-detail": {
+              "components": [
+                {
+                  "key": "TeamMembers",
+                  "component": "QunexTechTeamMembers1"
+                },
+                {
+                  "key": "TeamDetail",
+                  "component": "QunexTechTeamDetail1"
+                }
+              ],
+              "expand": "TeamMembers.items"
+            },
+            "job-detail": {
+              "components": [
+                {
+                  "key": "CareersJobs",
+                  "component": "QunexTechCareersJobs1"
+                }
+              ],
+              "expand": "CareersJobs.items"
+            }
+          }
+        }
+      },
+      "sections": {
+        "PageBanner": {
+          "variants": {
+            "QunexTechHomePageBanner1": {
+              "title": "Home",
+              "eyebrow": "Software · Cloud · AI",
+              "description": "We design and build software, modernize cloud infrastructure, and automate the work that slows teams down.",
+              "image": "/images/photos/engineering-team.webp"
+            },
+            "QunexTechAboutPageBanner1": {
+              "title": "About us",
+              "eyebrow": "QunexTech",
+              "description": "Design, engineering, and delivery for businesses building new products or improving existing systems.",
+              "image": "/images/photos/team-workshop.webp"
+            },
+            "QunexTechWhyChooseUsPageBanner1": {
+              "title": "Why choose us",
+              "eyebrow": "Working with us",
+              "description": "Work with a team that keeps priorities, delivery decisions, and handover visible throughout the project.",
+              "image": "/images/photos/consulting-session.webp"
+            },
+            "QunexTechTeamPageBanner1": {
+              "title": "Our team",
+              "eyebrow": "People behind the work",
+              "description": "Meet the designers, engineers, and delivery specialists who build with QunexTech.",
+              "image": "/images/photos/team-workshop.webp"
+            },
+            "QunexTechCareersPageBanner1": {
+              "title": "Careers",
+              "eyebrow": "Join QunexTech",
+              "description": "Grow your career building software, cloud, and AI solutions with a small, senior team.",
+              "image": "/images/photos/engineering-team.webp"
+            },
+            "QunexTechAwardsPageBanner1": {
+              "title": "Awards",
+              "eyebrow": "Recognition",
+              "description": "Awards and milestones that reflect the quality of our work and the trust of our clients.",
+              "image": "/images/photos/team-workshop.webp"
+            },
+            "QunexTechTestimonialsPageBanner1": {
+              "title": "Testimonials",
+              "eyebrow": "Client feedback",
+              "description": "What clients say about working with QunexTech.",
+              "image": "/images/photos/consulting-session.webp"
+            },
+            "QunexTechFaqPageBanner1": {
+              "title": "FAQs",
+              "eyebrow": "Help centre",
+              "description": "Answers to common questions about working with QunexTech.",
+              "image": "/images/photos/reviewing-metrics.webp"
+            },
+            "QunexTechContactPageBanner1": {
+              "title": "Contact us",
+              "eyebrow": "Get in touch",
+              "description": "Tell us what you’re working on or ask us about our services.",
+              "image": "/images/photos/consulting-session.webp"
+            },
+            "QunexTechRequestQuotePageBanner1": {
+              "title": "Request a quote",
+              "eyebrow": "Start a project",
+              "description": "Share the details of your project so we can understand the scope and discuss the next step.",
+              "image": "/images/photos/roadmap-planning.webp"
+            },
+            "QunexTechServicesPageBanner1": {
+              "title": "Our services",
+              "eyebrow": "What we do",
+              "description": "Software, cloud, and automation services for new products and the systems your teams already depend on.",
+              "image": "/images/photos/software-developer.webp"
+            },
+            "QunexTechIndustriesPageBanner1": {
+              "title": "Industries",
+              "eyebrow": "Who we support",
+              "description": "Build tools that fit the operations, users, and constraints of your industry.",
+              "image": "/images/photos/reporting-dashboard.webp"
+            },
+            "QunexTechPortfolioPageBanner1": {
+              "title": "Our portfolio",
+              "eyebrow": "Solution examples",
+              "description": "Explore sample solutions across software, cloud infrastructure, and AI automation.",
+              "image": "/images/photos/analytics-team.webp"
+            },
+            "QunexTechBlogPageBanner1": {
+              "title": "Our blog",
+              "eyebrow": "Insights",
+              "description": "Practical ideas on software delivery, infrastructure, and automation.",
+              "image": "/images/photos/source-code.webp"
+            },
+            "QunexTechPrivacyPolicyPageBanner1": {
+              "title": "Privacy policy",
+              "eyebrow": "Legal",
+              "description": "How we use the information you submit through this website.",
+              "image": "/images/photos/document-review.webp"
+            },
+            "QunexTechTermsConditionsPageBanner1": {
+              "title": "Terms & conditions",
+              "eyebrow": "Legal",
+              "description": "General information about using the QunexTech website.",
+              "image": "/images/photos/document-review.webp"
+            },
+            "QunexTechSitemapPageBanner1": {
+              "title": "Sitemap",
+              "eyebrow": "Site navigation",
+              "description": "Find services, company information, resources, and contact pages.",
+              "image": "/images/photos/network-hardware.webp"
+            }
+          }
+        },
+        "ServiceListing": {
+          "variants": {
+            "QunexTechServiceListing1": {
+              "services": [
+                {
+                  "slug": "software-development",
+                  "title": "Software Development",
+                  "icon": "code",
+                  "tagline": "Custom web platforms",
+                  "text": "Build custom web platforms and business applications around the way your team works.",
+                  "image": "/images/photos/software-developer.webp",
+                  "intro": [
+                    "Off-the-shelf tools rarely match the way a business actually runs. We design and build web platforms, internal tools, and customer-facing applications around your real workflows, so people spend less time working around their software.",
+                    "Every build starts with a clear first release: one complete workflow, tested with the people who will use it. From there we extend the product in small, reviewable increments, with automated tests and documentation growing alongside the code."
+                  ],
+                  "checks": [
+                    "Product discovery and scoping",
+                    "Full-stack web development",
+                    "API design and third-party integrations",
+                    "Automated testing and release pipelines"
+                  ],
+                  "benefits": [
+                    {
+                      "title": "Built around your process",
+                      "text": "Screens, data, and permissions follow how your team works, not the other way round."
+                    },
+                    {
+                      "title": "Maintainable by design",
+                      "text": "Readable code, tests, and documentation so your team or ours can keep improving it."
+                    },
+                    {
+                      "title": "Room to grow",
+                      "text": "Architecture that supports new features, integrations, and more users without a rewrite."
+                    }
+                  ],
+                  "deliverables": [
+                    "Working software released in stages",
+                    "Source code in your repository",
+                    "Technical documentation",
+                    "Test suite and deployment pipeline"
+                  ],
+                  "faq": [
+                    {
+                      "q": "Can you take over an existing codebase?",
+                      "a": "Yes. We start with a short review of the code, infrastructure, and open issues, then agree on what to stabilise first before adding features."
+                    },
+                    {
+                      "q": "Which technologies do you use?",
+                      "a": "We choose a stack that fits your team and existing systems — typically modern TypeScript web frameworks, proven databases, and managed cloud services."
+                    },
+                    {
+                      "q": "How do we see progress?",
+                      "a": "You get access to a staging environment and regular demos, so you can review working features rather than status reports."
+                    }
+                  ],
+                  "gallery": [
+                    "/images/photos/source-code.webp",
+                    "/images/photos/engineering-team.webp",
+                    "/images/photos/team-workshop.webp"
+                  ]
+                },
+                {
+                  "slug": "cloud-devops",
+                  "title": "Cloud & DevOps",
+                  "icon": "cloud",
+                  "tagline": "Infrastructure that is easy to run",
+                  "text": "Modernize your infrastructure, automate releases, and make systems easier to operate.",
+                  "image": "/images/photos/server-room.webp",
+                  "intro": [
+                    "Slow, manual releases and fragile servers cost teams time and confidence. We help you move to cloud infrastructure that is defined in code, deployed automatically, and observable when something goes wrong.",
+                    "Whether you are migrating an existing application or setting up a new platform, we plan the change around a rollback path and hand over runbooks your team can actually use."
+                  ],
+                  "checks": [
+                    "Cloud architecture and migration planning",
+                    "CI/CD pipelines and release automation",
+                    "Infrastructure as code",
+                    "Monitoring, alerting, and handover"
+                  ],
+                  "benefits": [
+                    {
+                      "title": "Faster, safer releases",
+                      "text": "Automated checks and repeatable deployments replace manual steps and late-night fixes."
+                    },
+                    {
+                      "title": "Clear cost and ownership",
+                      "text": "Tagged resources and documented environments make it obvious what runs where and why."
+                    },
+                    {
+                      "title": "Fewer surprises",
+                      "text": "Dashboards and alerts help your team spot problems before customers do."
+                    }
+                  ],
+                  "deliverables": [
+                    "Target architecture and migration plan",
+                    "Infrastructure defined as code",
+                    "Deployment pipeline with rollback",
+                    "Runbooks and monitoring dashboards"
+                  ],
+                  "faq": [
+                    {
+                      "q": "Do you work with a specific cloud provider?",
+                      "a": "We work with the major providers and recommend one based on your existing contracts, skills, and compliance needs."
+                    },
+                    {
+                      "q": "Can you migrate without downtime?",
+                      "a": "We plan migrations to minimise disruption, rehearse cutovers in staging, and agree on a rollback plan before any production change."
+                    },
+                    {
+                      "q": "Will our team be able to run it afterwards?",
+                      "a": "Yes. Handover includes documentation, runbooks, and working sessions with the people who will own the platform."
+                    }
+                  ],
+                  "gallery": [
+                    "/images/photos/data-center-technician.webp",
+                    "/images/photos/network-hardware.webp",
+                    "/images/photos/tablet-dashboard.webp"
+                  ]
+                },
+                {
+                  "slug": "ai-automation",
+                  "title": "AI & Automation",
+                  "icon": "spark",
+                  "tagline": "Practical automation with people in control",
+                  "text": "Reduce repetitive work with practical AI features and automation that fit your existing tools.",
+                  "image": "/images/photos/analytics-team.webp",
+                  "intro": [
+                    "Many teams spend hours copying data between systems, reading documents, and answering the same questions. We map those workflows and automate the repetitive parts, using AI where it genuinely helps and simple rules where they are enough.",
+                    "We build automation with human review built in: uncertain results are routed to a person, decisions are logged, and the workflow is evaluated against real examples before it goes live."
+                  ],
+                  "checks": [
+                    "Workflow mapping and opportunity review",
+                    "Document and data extraction",
+                    "Evaluation against real examples",
+                    "Human review and audit trails"
+                  ],
+                  "benefits": [
+                    {
+                      "title": "Time back for your team",
+                      "text": "Automate the routine steps so people can focus on decisions and customers."
+                    },
+                    {
+                      "title": "Measured before launch",
+                      "text": "Every automation is tested against sample data so you know how it behaves."
+                    },
+                    {
+                      "title": "Fits existing tools",
+                      "text": "Integrations with the systems you already use, rather than another place to log in."
+                    }
+                  ],
+                  "deliverables": [
+                    "Workflow map and automation plan",
+                    "Evaluation set and results",
+                    "Production automation with review queue",
+                    "Monitoring and improvement process"
+                  ],
+                  "faq": [
+                    {
+                      "q": "Is our data used to train public models?",
+                      "a": "We design automations so your data stays within the services and agreements you approve, and we document how information flows."
+                    },
+                    {
+                      "q": "What if the AI gets something wrong?",
+                      "a": "Uncertain or high-impact results go to a human reviewer. Corrections are tracked and used to improve rules, prompts, or inputs."
+                    },
+                    {
+                      "q": "Where should we start?",
+                      "a": "Pick one high-volume, well-understood workflow. A short discovery session helps identify where automation will have the clearest impact."
+                    }
+                  ],
+                  "gallery": [
+                    "/images/photos/document-review.webp",
+                    "/images/photos/reviewing-metrics.webp",
+                    "/images/photos/reporting-dashboard.webp"
+                  ]
+                },
+                {
+                  "slug": "mobile-app-development",
+                  "title": "Mobile App Development",
+                  "icon": "mobile",
+                  "tagline": "Apps people keep using",
+                  "text": "Deliver mobile experiences that make everyday tasks easier for customers and teams.",
+                  "image": "/images/photos/mobile-app-testing.webp",
+                  "intro": [
+                    "A good mobile app does a few things very well. We help you decide what those things are, design flows that work one-handed and on the move, and build apps that feel at home on each platform.",
+                    "We test on real devices throughout development and handle the details of app store submission, release tracks, and crash reporting so launch day is uneventful."
+                  ],
+                  "checks": [
+                    "Mobile UX and prototyping",
+                    "Cross-platform and native development",
+                    "Offline support and device testing",
+                    "App store release and monitoring"
+                  ],
+                  "benefits": [
+                    {
+                      "title": "Focused experiences",
+                      "text": "Fewer screens, clearer flows, and the features users actually reach for."
+                    },
+                    {
+                      "title": "Works in the field",
+                      "text": "Offline-friendly design for teams with patchy connections."
+                    },
+                    {
+                      "title": "Smooth releases",
+                      "text": "Staged rollouts and crash reporting make updates low-risk."
+                    }
+                  ],
+                  "deliverables": [
+                    "Clickable prototype",
+                    "iOS and Android builds",
+                    "Backend APIs where needed",
+                    "Store listings and release process"
+                  ],
+                  "faq": [
+                    {
+                      "q": "Native or cross-platform?",
+                      "a": "It depends on your features, team, and budget. We explain the trade-offs and recommend an approach during discovery."
+                    },
+                    {
+                      "q": "Can you help publish to the app stores?",
+                      "a": "Yes. We prepare builds, store listings, and review submissions, and set up release tracks for testing."
+                    },
+                    {
+                      "q": "Do you support apps after launch?",
+                      "a": "We can scope ongoing updates, OS compatibility work, and new features as part of an ongoing engagement."
+                    }
+                  ],
+                  "gallery": [
+                    "/images/photos/field-inventory.webp",
+                    "/images/photos/interface-wireframes.webp",
+                    "/images/photos/tablet-dashboard.webp"
+                  ]
+                },
+                {
+                  "slug": "ui-ux-design",
+                  "title": "UI/UX Design",
+                  "icon": "design",
+                  "tagline": "Clear, accessible interfaces",
+                  "text": "Turn complex requirements into clear, accessible experiences people can use with confidence.",
+                  "image": "/images/photos/interface-wireframes.webp",
+                  "intro": [
+                    "Complex products do not need complicated interfaces. We research how people work, prototype the critical journeys, and test them with real users before a line of production code is written.",
+                    "Our designs are delivered as a documented design system — components, states, and accessibility notes — so developers can build consistently and the product stays coherent as it grows."
+                  ],
+                  "checks": [
+                    "User research and journey mapping",
+                    "Wireframes and interactive prototypes",
+                    "Design systems and component libraries",
+                    "Usability and accessibility testing"
+                  ],
+                  "benefits": [
+                    {
+                      "title": "Fewer support requests",
+                      "text": "Clear flows and helpful errors mean people get stuck less often."
+                    },
+                    {
+                      "title": "Accessible from the start",
+                      "text": "Contrast, keyboard use, and screen reader support are designed in, not bolted on."
+                    },
+                    {
+                      "title": "Faster development",
+                      "text": "A shared component library removes guesswork for engineers."
+                    }
+                  ],
+                  "deliverables": [
+                    "Research findings and journey maps",
+                    "Interactive prototypes",
+                    "Design system and UI kit",
+                    "Usability test reports"
+                  ],
+                  "faq": [
+                    {
+                      "q": "Can you redesign part of an existing product?",
+                      "a": "Yes. We often start with one high-impact journey and extend the improved patterns across the product over time."
+                    },
+                    {
+                      "q": "Do you test with real users?",
+                      "a": "We run moderated and unmoderated tests with people who match your audience, and share recordings and findings."
+                    },
+                    {
+                      "q": "Will developers get what they need?",
+                      "a": "Designs are handed over with specs, states, and component documentation, and we stay available during the build."
+                    }
+                  ],
+                  "gallery": [
+                    "/images/photos/design-workspace.webp",
+                    "/images/photos/mobile-app-testing.webp",
+                    "/images/photos/team-workshop.webp"
+                  ]
+                },
+                {
+                  "slug": "it-consulting",
+                  "title": "IT Consulting",
+                  "icon": "layers",
+                  "tagline": "Roadmaps you can act on",
+                  "text": "Get a technical roadmap that fits your priorities, budget, and the systems you already rely on.",
+                  "image": "/images/photos/consulting-session.webp",
+                  "intro": [
+                    "When systems have grown over years, it can be hard to know what to fix first. We assess your current applications, infrastructure, and integrations, and turn what we find into a prioritised, costed roadmap.",
+                    "Our recommendations are practical: what to keep, what to replace, what to integrate, and in which order — written so both technical and business stakeholders can make decisions."
+                  ],
+                  "checks": [
+                    "Technical and architecture assessment",
+                    "Integration and data strategy",
+                    "Vendor and build-versus-buy reviews",
+                    "Delivery roadmap and estimates"
+                  ],
+                  "benefits": [
+                    {
+                      "title": "Clear priorities",
+                      "text": "Know which changes deliver the most value for the effort and risk involved."
+                    },
+                    {
+                      "title": "Independent advice",
+                      "text": "Recommendations based on your needs, not on a product we want to sell."
+                    },
+                    {
+                      "title": "Ready to execute",
+                      "text": "A roadmap broken into scoped phases your team or ours can deliver."
+                    }
+                  ],
+                  "deliverables": [
+                    "Current-state assessment",
+                    "Target architecture",
+                    "Prioritised roadmap with estimates",
+                    "Executive summary"
+                  ],
+                  "faq": [
+                    {
+                      "q": "How long does an assessment take?",
+                      "a": "Most assessments take a few weeks, depending on the number of systems and stakeholders involved."
+                    },
+                    {
+                      "q": "Do we have to use you for delivery?",
+                      "a": "No. The roadmap is yours, written so any capable team can deliver it."
+                    },
+                    {
+                      "q": "What do you need from us?",
+                      "a": "Access to the relevant people, documentation, and systems, plus a sponsor who can make decisions."
+                    }
+                  ],
+                  "gallery": [
+                    "/images/photos/roadmap-planning.webp",
+                    "/images/photos/reporting-dashboard.webp",
+                    "/images/photos/reviewing-metrics.webp"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "IndustryListing": {
+          "variants": {
+            "QunexTechIndustryListing1": {
+              "industries": [
+                {
+                  "slug": "retail-ecommerce",
+                  "title": "Retail & E-commerce",
+                  "icon": "cart",
+                  "image": "/images/photos/order-fulfillment.webp",
+                  "summary": "Storefronts, order management, and integrations that connect sales, stock, and fulfilment.",
+                  "intro": "Retail teams juggle storefronts, marketplaces, stock levels, and delivery partners. We build the systems that keep orders, inventory, and customer information in sync so staff spend less time reconciling spreadsheets.",
+                  "challenges": [
+                    "Orders and stock spread across several channels",
+                    "Manual updates between the storefront and back office",
+                    "Slow pages that lose mobile shoppers",
+                    "Little visibility into fulfilment status"
+                  ],
+                  "solutions": [
+                    {
+                      "title": "Connected commerce",
+                      "text": "Integrate storefronts, marketplaces, payments, and inventory into one reliable flow."
+                    },
+                    {
+                      "title": "Order operations",
+                      "text": "Dashboards and workflows for picking, packing, returns, and customer updates."
+                    },
+                    {
+                      "title": "Fast storefronts",
+                      "text": "Performance-focused web experiences that work well on every device."
+                    }
+                  ],
+                  "services": [
+                    "software-development",
+                    "mobile-app-development",
+                    "ui-ux-design"
+                  ],
+                  "gallery": [
+                    "/images/photos/mobile-shopping.webp",
+                    "/images/photos/warehouse-operations.webp",
+                    "/images/photos/reporting-dashboard.webp"
+                  ]
+                },
+                {
+                  "slug": "healthcare",
+                  "title": "Healthcare",
+                  "icon": "heart",
+                  "image": "/images/photos/digital-healthcare.webp",
+                  "summary": "Patient-friendly portals, scheduling, and secure workflows for clinics and care providers.",
+                  "intro": "Care providers need tools that are simple for patients and dependable for staff. We design appointment, intake, and communication workflows with privacy and accessibility built in from the first sprint.",
+                  "challenges": [
+                    "Paper-based intake and duplicated data entry",
+                    "Appointment no-shows and phone-heavy scheduling",
+                    "Strict privacy and access requirements",
+                    "Staff juggling disconnected tools"
+                  ],
+                  "solutions": [
+                    {
+                      "title": "Patient portals",
+                      "text": "Online booking, reminders, forms, and secure messaging in one place."
+                    },
+                    {
+                      "title": "Digital intake",
+                      "text": "Structured forms and document capture that feed straight into your records."
+                    },
+                    {
+                      "title": "Secure by design",
+                      "text": "Role-based access, audit trails, and careful handling of sensitive information."
+                    }
+                  ],
+                  "services": [
+                    "software-development",
+                    "ai-automation",
+                    "ui-ux-design"
+                  ],
+                  "gallery": [
+                    "/images/photos/document-review.webp",
+                    "/images/photos/tablet-dashboard.webp",
+                    "/images/photos/server-room.webp"
+                  ]
+                },
+                {
+                  "slug": "finance-fintech",
+                  "title": "Finance & Fintech",
+                  "icon": "wallet",
+                  "image": "/images/photos/financial-analysis.webp",
+                  "summary": "Customer onboarding, reporting, and automation for finance teams and fintech products.",
+                  "intro": "Finance products live or die on trust. We help teams streamline onboarding, automate reconciliations and reporting, and modernize platforms without compromising on reliability or auditability.",
+                  "challenges": [
+                    "Lengthy, document-heavy onboarding",
+                    "Manual reconciliations and month-end reporting",
+                    "Legacy systems that are risky to change",
+                    "Audit and compliance evidence scattered across tools"
+                  ],
+                  "solutions": [
+                    {
+                      "title": "Smooth onboarding",
+                      "text": "Guided digital journeys with document checks and human review where it matters."
+                    },
+                    {
+                      "title": "Automated reporting",
+                      "text": "Pipelines that collect, validate, and present financial data on schedule."
+                    },
+                    {
+                      "title": "Safe modernization",
+                      "text": "Phased migrations with monitoring, rollback plans, and full audit trails."
+                    }
+                  ],
+                  "services": [
+                    "ai-automation",
+                    "cloud-devops",
+                    "it-consulting"
+                  ],
+                  "gallery": [
+                    "/images/photos/reporting-dashboard.webp",
+                    "/images/photos/reviewing-metrics.webp",
+                    "/images/photos/document-review.webp"
+                  ]
+                },
+                {
+                  "slug": "education",
+                  "title": "Education & E-learning",
+                  "icon": "graduation",
+                  "image": "/images/photos/digital-classroom.webp",
+                  "summary": "Learning platforms, student portals, and admin tools for schools and training providers.",
+                  "intro": "Educators need technology that gets out of the way. We build learning platforms, enrolment flows, and admin dashboards that work for students, teachers, and administrators alike.",
+                  "challenges": [
+                    "Enrolment and fee collection handled manually",
+                    "Course content spread across many tools",
+                    "Limited insight into learner progress",
+                    "Accessibility needs across diverse audiences"
+                  ],
+                  "solutions": [
+                    {
+                      "title": "Learning platforms",
+                      "text": "Course delivery, assessments, and progress tracking in a single experience."
+                    },
+                    {
+                      "title": "Student portals",
+                      "text": "Self-service enrolment, schedules, documents, and communication."
+                    },
+                    {
+                      "title": "Insightful dashboards",
+                      "text": "Clear reporting on attendance, progress, and engagement."
+                    }
+                  ],
+                  "services": [
+                    "software-development",
+                    "mobile-app-development",
+                    "ui-ux-design"
+                  ],
+                  "gallery": [
+                    "/images/photos/team-workshop.webp",
+                    "/images/photos/mobile-app-testing.webp",
+                    "/images/photos/network-hardware.webp"
+                  ]
+                },
+                {
+                  "slug": "logistics-operations",
+                  "title": "Logistics & Operations",
+                  "icon": "truck",
+                  "image": "/images/photos/warehouse-operations.webp",
+                  "summary": "Operational dashboards, document workflows, and integrations that improve visibility.",
+                  "intro": "Operations teams depend on accurate, timely information. We connect the systems behind shipments, assets, and field work so everyone sees the same picture in real time.",
+                  "challenges": [
+                    "Status updates arriving by phone and email",
+                    "Paperwork slowing down every handover",
+                    "Disconnected carrier and partner systems",
+                    "Field teams working without up-to-date information"
+                  ],
+                  "solutions": [
+                    {
+                      "title": "Live visibility",
+                      "text": "Dashboards that track jobs, shipments, and exceptions as they happen."
+                    },
+                    {
+                      "title": "Document automation",
+                      "text": "Extract and validate details from delivery notes, invoices, and forms."
+                    },
+                    {
+                      "title": "Field apps",
+                      "text": "Offline-ready mobile tools for drivers, technicians, and site staff."
+                    }
+                  ],
+                  "services": [
+                    "ai-automation",
+                    "mobile-app-development",
+                    "cloud-devops"
+                  ],
+                  "gallery": [
+                    "/images/photos/field-inventory.webp",
+                    "/images/photos/order-fulfillment.webp",
+                    "/images/photos/tablet-dashboard.webp"
+                  ]
+                },
+                {
+                  "slug": "professional-services",
+                  "title": "Professional Services",
+                  "icon": "briefcase",
+                  "image": "/images/photos/consulting-session.webp",
+                  "summary": "Client portals, reporting tools, and workflows that connect teams to their clients.",
+                  "intro": "Agencies, consultancies, and firms run on knowledge and client relationships. We build portals and internal tools that make collaboration, approvals, and reporting effortless.",
+                  "challenges": [
+                    "Client updates scattered across email threads",
+                    "Time-consuming manual reporting",
+                    "Approvals that stall projects",
+                    "Knowledge locked in individual inboxes"
+                  ],
+                  "solutions": [
+                    {
+                      "title": "Client portals",
+                      "text": "Share documents, progress, and approvals in one branded space."
+                    },
+                    {
+                      "title": "Workflow automation",
+                      "text": "Automate intake, approvals, and recurring reports."
+                    },
+                    {
+                      "title": "Knowledge tools",
+                      "text": "Searchable internal knowledge bases and AI-assisted drafting with review."
+                    }
+                  ],
+                  "services": [
+                    "software-development",
+                    "ai-automation",
+                    "it-consulting"
+                  ],
+                  "gallery": [
+                    "/images/photos/document-review.webp",
+                    "/images/photos/roadmap-planning.webp",
+                    "/images/photos/reporting-dashboard.webp"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "ProjectListing": {
+          "variants": {
+            "QunexTechProjectListing1": {
+              "projects": [
+                {
+                  "slug": "operations-workspace",
+                  "title": "Operations workspace",
+                  "category": "Software",
+                  "service": "software-development",
+                  "type": "Concept",
+                  "image": "/images/photos/reporting-dashboard.webp",
+                  "summary": "A shared workspace that brings approvals, task status, and reporting into one view.",
+                  "overview": [
+                    "Operations teams often juggle spreadsheets, email threads, and several tools to move a request from submission to sign-off. This concept brings those steps into a single workspace.",
+                    "Role-based access, an approval queue, and an activity trail let each person see what needs their attention — and the context behind every decision."
+                  ],
+                  "challenge": "Requests were tracked in different places, approvals stalled in inboxes, and nobody had a reliable view of what was outstanding.",
+                  "approach": [
+                    {
+                      "title": "Map the workflow",
+                      "text": "Document each request type, who approves it, and what information they need."
+                    },
+                    {
+                      "title": "Design the queue",
+                      "text": "Prototype a single approval queue with filters, comments, and clear status."
+                    },
+                    {
+                      "title": "Build in stages",
+                      "text": "Release one request type first, then add the rest once the pattern is proven."
+                    }
+                  ],
+                  "outcome": [
+                    "One place to submit, approve, and track requests",
+                    "A complete audit trail for every decision",
+                    "Reporting built from live data instead of manual exports"
+                  ],
+                  "quote": "The best internal tools disappear into the work — people notice the time they get back, not the software.",
+                  "tags": [
+                    "Web app",
+                    "Workflow",
+                    "Reporting"
+                  ],
+                  "gallery": [
+                    "/images/photos/team-workshop.webp",
+                    "/images/photos/analytics-team.webp",
+                    "/images/photos/software-developer.webp"
+                  ]
+                },
+                {
+                  "slug": "cloud-release-pipeline",
+                  "title": "Cloud release pipeline",
+                  "category": "Cloud",
+                  "service": "cloud-devops",
+                  "type": "Reference architecture",
+                  "image": "/images/photos/data-center-technician.webp",
+                  "summary": "A reference architecture for promoting releases from test environments to production.",
+                  "overview": [
+                    "This reference architecture shows how a team can move from manual deployments to automated, repeatable releases with clear promotion steps between environments.",
+                    "Automated checks validate each build, while environment promotion and a documented rollback path keep maintainers in control of production changes."
+                  ],
+                  "challenge": "Releases depended on a few people running manual steps, which made deployments slow, risky, and hard to schedule.",
+                  "approach": [
+                    {
+                      "title": "Define infrastructure as code",
+                      "text": "Describe every environment in version-controlled templates."
+                    },
+                    {
+                      "title": "Automate the checks",
+                      "text": "Run tests, security scans, and smoke tests on every change."
+                    },
+                    {
+                      "title": "Promote with confidence",
+                      "text": "Move the same build through staging to production, with one-step rollback."
+                    }
+                  ],
+                  "outcome": [
+                    "Repeatable deployments without manual steps",
+                    "Consistent environments from test to production",
+                    "A documented rollback path for every release"
+                  ],
+                  "quote": "A good pipeline makes the safe way to release also the easiest way.",
+                  "tags": [
+                    "CI/CD",
+                    "Infrastructure as code",
+                    "Monitoring"
+                  ],
+                  "gallery": [
+                    "/images/photos/server-room.webp",
+                    "/images/photos/network-hardware.webp",
+                    "/images/photos/source-code.webp"
+                  ]
+                },
+                {
+                  "slug": "document-intake-assistant",
+                  "title": "Document intake assistant",
+                  "category": "AI",
+                  "service": "ai-automation",
+                  "type": "Prototype",
+                  "image": "/images/photos/document-review.webp",
+                  "summary": "A prototype workflow that extracts key details from incoming documents for review.",
+                  "overview": [
+                    "Teams that process forms, invoices, or applications spend a lot of time re-typing information. This prototype reads incoming documents and pre-fills the fields a reviewer needs.",
+                    "A human review step confirms extracted fields before anything is transferred into the system of record, and every correction is logged."
+                  ],
+                  "challenge": "Staff manually copied details from documents into a core system, creating backlogs and occasional data-entry errors.",
+                  "approach": [
+                    {
+                      "title": "Collect examples",
+                      "text": "Gather representative documents and agree on the fields that matter."
+                    },
+                    {
+                      "title": "Extract and score",
+                      "text": "Pull out key details and flag low-confidence results for attention."
+                    },
+                    {
+                      "title": "Review before saving",
+                      "text": "Show reviewers the document and extracted fields side by side."
+                    }
+                  ],
+                  "outcome": [
+                    "Less manual re-typing for reviewers",
+                    "Low-confidence results routed to people",
+                    "A log of corrections to guide improvements"
+                  ],
+                  "quote": "Automation works best when people stay in control of the decisions that matter.",
+                  "tags": [
+                    "AI",
+                    "Document processing",
+                    "Human review"
+                  ],
+                  "gallery": [
+                    "/images/photos/reviewing-metrics.webp",
+                    "/images/photos/analytics-team.webp",
+                    "/images/photos/consulting-session.webp"
+                  ]
+                },
+                {
+                  "slug": "field-service-app",
+                  "title": "Field service app",
+                  "category": "Mobile",
+                  "service": "mobile-app-development",
+                  "type": "Concept",
+                  "image": "/images/photos/field-inventory.webp",
+                  "summary": "A mobile app concept that lets field teams view jobs, capture notes, and work offline.",
+                  "overview": [
+                    "Field technicians need job details, site history, and a quick way to record their work — often where the signal is weak. This concept puts that into a focused mobile app.",
+                    "Jobs sync when a connection is available, and photos and notes are queued safely until they can be uploaded."
+                  ],
+                  "challenge": "Paper job sheets and phone calls slowed down scheduling and left office teams waiting for updates.",
+                  "approach": [
+                    {
+                      "title": "Shadow the team",
+                      "text": "Observe real visits to understand what technicians need on site."
+                    },
+                    {
+                      "title": "Design for one hand",
+                      "text": "Large controls, short flows, and minimal typing."
+                    },
+                    {
+                      "title": "Plan for offline",
+                      "text": "Store jobs locally and sync changes when connectivity returns."
+                    }
+                  ],
+                  "outcome": [
+                    "Job details available on site, even offline",
+                    "Notes and photos captured at the source",
+                    "Faster updates for the office team"
+                  ],
+                  "quote": "Design for the worst signal and the busiest moment, and the app will work everywhere else.",
+                  "tags": [
+                    "Mobile",
+                    "Offline",
+                    "Field teams"
+                  ],
+                  "gallery": [
+                    "/images/photos/mobile-app-testing.webp",
+                    "/images/photos/tablet-dashboard.webp",
+                    "/images/photos/warehouse-operations.webp"
+                  ]
+                },
+                {
+                  "slug": "customer-portal-design-system",
+                  "title": "Customer portal design system",
+                  "category": "Design",
+                  "service": "ui-ux-design",
+                  "type": "Concept",
+                  "image": "/images/photos/design-workspace.webp",
+                  "summary": "A component library and patterns for a consistent, accessible customer portal.",
+                  "overview": [
+                    "As products grow, screens drift apart and accessibility issues creep in. This concept defines a design system for a customer portal: tokens, components, and usage guidance.",
+                    "Each component is documented with states, keyboard behaviour, and content guidelines, so designers and developers make the same decisions."
+                  ],
+                  "challenge": "Inconsistent screens and one-off components made the portal harder to use and slower to change.",
+                  "approach": [
+                    {
+                      "title": "Audit the interface",
+                      "text": "Inventory existing patterns and group duplicates."
+                    },
+                    {
+                      "title": "Define foundations",
+                      "text": "Agree on colour, type, spacing, and accessibility rules."
+                    },
+                    {
+                      "title": "Build the library",
+                      "text": "Create documented components shared by design and code."
+                    }
+                  ],
+                  "outcome": [
+                    "Consistent patterns across the portal",
+                    "Accessibility considered for every component",
+                    "Faster design and build of new features"
+                  ],
+                  "quote": "A design system is a set of decisions you only have to make once.",
+                  "tags": [
+                    "Design system",
+                    "Accessibility",
+                    "UI kit"
+                  ],
+                  "gallery": [
+                    "/images/photos/interface-wireframes.webp",
+                    "/images/photos/mobile-app-testing.webp",
+                    "/images/photos/team-workshop.webp"
+                  ]
+                },
+                {
+                  "slug": "legacy-modernization-roadmap",
+                  "title": "Legacy modernization roadmap",
+                  "category": "Consulting",
+                  "service": "it-consulting",
+                  "type": "Example engagement",
+                  "image": "/images/photos/roadmap-planning.webp",
+                  "summary": "An example roadmap for replacing an ageing core system in manageable phases.",
+                  "overview": [
+                    "Replacing a core system all at once is risky. This example engagement shows how an assessment can turn a large modernization into a sequence of smaller, lower-risk projects.",
+                    "The roadmap identifies which workflows to move first, how to run old and new systems side by side, and how to retire legacy components safely."
+                  ],
+                  "challenge": "A business-critical system was difficult to change, but a full rewrite felt too risky to approve.",
+                  "approach": [
+                    {
+                      "title": "Assess the current state",
+                      "text": "Map modules, integrations, data flows, and pain points."
+                    },
+                    {
+                      "title": "Choose the first slice",
+                      "text": "Select a workflow with clear boundaries and measurable value."
+                    },
+                    {
+                      "title": "Plan the transition",
+                      "text": "Sequence later phases with estimates and decision points."
+                    }
+                  ],
+                  "outcome": [
+                    "A phased plan instead of a single big-bang rewrite",
+                    "Clear decision points for stakeholders",
+                    "Reduced risk through side-by-side running"
+                  ],
+                  "quote": "Modernization succeeds one complete workflow at a time.",
+                  "tags": [
+                    "Roadmap",
+                    "Architecture",
+                    "Modernization"
+                  ],
+                  "gallery": [
+                    "/images/photos/consulting-session.webp",
+                    "/images/photos/engineering-team.webp",
+                    "/images/photos/source-code.webp"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "ArticleListing": {
+          "variants": {
+            "QunexTechArticleListing1": {
+              "posts": [
+                {
+                  "slug": "what-to-modernize-first",
+                  "title": "What to modernize first in a legacy application",
+                  "category": "Software",
+                  "image": "/images/photos/source-code.webp",
+                  "readTime": "6 min read",
+                  "excerpt": "Start by mapping the workflows that cause delays and the systems that depend on them.",
+                  "intro": [
+                    "Legacy applications rarely fail all at once. They slow teams down gradually: a report that takes a day to produce, a change that needs three people to deploy, an integration nobody wants to touch.",
+                    "Choosing where to start is the hardest part of modernization. Here is the approach we use to find a first step that is small enough to deliver and valuable enough to matter."
+                  ],
+                  "sections": [
+                    {
+                      "heading": "Map the workflows, not just the code",
+                      "text": "List the business workflows the system supports and note where people wait, re-type data, or rely on workarounds. Pain is usually concentrated in a few places."
+                    },
+                    {
+                      "heading": "Pick a slice with clear boundaries",
+                      "text": "Choose one complete workflow with a measurable outcome and few dependencies. Document its current behaviour before you change it."
+                    },
+                    {
+                      "heading": "Run old and new side by side",
+                      "text": "Route a subset of work through the new implementation and compare results before switching over fully."
+                    }
+                  ],
+                  "checklist": [
+                    "Workflow inventory",
+                    "Dependency map",
+                    "Measurable success criteria",
+                    "Rollback plan"
+                  ],
+                  "quote": "Modernization succeeds one complete workflow at a time.",
+                  "closing": "Once the first slice is live, the patterns you established — tests, deployment, data migration — make every following step faster.",
+                  "tags": [
+                    "Modernization",
+                    "Architecture",
+                    "Planning"
+                  ],
+                  "supportingImage": "/images/photos/software-developer.webp"
+                },
+                {
+                  "slug": "first-cloud-migration-checklist",
+                  "title": "A checklist for your first cloud migration",
+                  "category": "Cloud",
+                  "image": "/images/photos/network-hardware.webp",
+                  "readTime": "5 min read",
+                  "excerpt": "Inventory dependencies, agree on a rollback plan, and decide who owns the system after cutover.",
+                  "intro": [
+                    "A cloud migration is as much about people and process as it is about servers. Most problems we see come from missing dependencies or unclear ownership, not from the cloud platform itself.",
+                    "Use this checklist to prepare before you move anything to production."
+                  ],
+                  "sections": [
+                    {
+                      "heading": "Know everything the system talks to",
+                      "text": "List databases, file shares, scheduled jobs, external APIs, and the people who rely on each. Hidden dependencies cause most cutover surprises."
+                    },
+                    {
+                      "heading": "Rehearse the cutover",
+                      "text": "Practice the migration against a staging environment, time each step, and confirm data integrity afterwards."
+                    },
+                    {
+                      "heading": "Decide who owns it afterwards",
+                      "text": "Agree who monitors the new environment, who is on call, and who makes the call if a rollback is needed."
+                    }
+                  ],
+                  "checklist": [
+                    "Dependency inventory",
+                    "Backups verified",
+                    "Monitoring in place",
+                    "Rollback decision owner"
+                  ],
+                  "quote": "The cutover should be the most boring day of the project.",
+                  "closing": "With preparation, migration day becomes a planned, reversible step rather than a leap of faith.",
+                  "tags": [
+                    "Cloud",
+                    "Migration",
+                    "DevOps"
+                  ],
+                  "supportingImage": "/images/photos/data-center-technician.webp"
+                },
+                {
+                  "slug": "human-review-in-ai-automation",
+                  "title": "Where human review fits in AI automation",
+                  "category": "AI",
+                  "image": "/images/photos/reviewing-metrics.webp",
+                  "readTime": "4 min read",
+                  "excerpt": "Give people an easy way to review uncertain results and correct mistakes.",
+                  "intro": [
+                    "AI can take on a lot of repetitive work, but it will occasionally be wrong. The question is not whether to include people, but where they add the most value.",
+                    "Designing the review step well is what turns a promising prototype into a workflow your team trusts."
+                  ],
+                  "sections": [
+                    {
+                      "heading": "Define what triggers review",
+                      "text": "Route low-confidence results, high-value cases, and unusual inputs to a person. Let routine, high-confidence results flow through."
+                    },
+                    {
+                      "heading": "Show reviewers the right context",
+                      "text": "Put the source document and the extracted result side by side, and highlight what the system was unsure about."
+                    },
+                    {
+                      "heading": "Learn from corrections",
+                      "text": "Track what reviewers change. Patterns in corrections point to better inputs, clearer rules, or stronger evaluation."
+                    }
+                  ],
+                  "checklist": [
+                    "Review triggers",
+                    "Side-by-side review screen",
+                    "Correction log",
+                    "Regular evaluation"
+                  ],
+                  "quote": "Automation works best when people stay in control of the decisions that matter.",
+                  "closing": "A thoughtful review step builds trust, improves quality over time, and makes it easier to automate more.",
+                  "tags": [
+                    "AI",
+                    "Automation",
+                    "Workflow"
+                  ],
+                  "supportingImage": "/images/photos/document-review.webp"
+                },
+                {
+                  "slug": "native-or-cross-platform",
+                  "title": "Native or cross-platform: choosing a mobile approach",
+                  "category": "Mobile",
+                  "image": "/images/photos/mobile-app-testing.webp",
+                  "readTime": "5 min read",
+                  "excerpt": "The right choice depends on your features, your team, and how you plan to maintain the app.",
+                  "intro": [
+                    "Few decisions in mobile projects generate as much debate as native versus cross-platform. Both approaches can produce excellent apps; the right one depends on your situation.",
+                    "These are the questions we work through with clients before recommending a direction."
+                  ],
+                  "sections": [
+                    {
+                      "heading": "What does the app need from the device?",
+                      "text": "Heavy use of platform-specific features, advanced graphics, or deep OS integration can favour native development."
+                    },
+                    {
+                      "heading": "Who will maintain it?",
+                      "text": "A single cross-platform codebase can be easier for a small team to maintain, especially if it shares skills with your web stack."
+                    },
+                    {
+                      "heading": "How fast do you need to learn?",
+                      "text": "If you are still validating the product, shipping to both platforms quickly may matter more than squeezing out every bit of performance."
+                    }
+                  ],
+                  "checklist": [
+                    "Feature requirements",
+                    "Team skills",
+                    "Release cadence",
+                    "Long-term maintenance plan"
+                  ],
+                  "quote": "Choose the approach your team can keep improving, not just the one that launches fastest.",
+                  "closing": "Whichever path you choose, invest in testing on real devices and a reliable release process.",
+                  "tags": [
+                    "Mobile",
+                    "Architecture",
+                    "Planning"
+                  ],
+                  "supportingImage": "/images/photos/tablet-dashboard.webp"
+                },
+                {
+                  "slug": "accessible-forms",
+                  "title": "Designing forms people actually finish",
+                  "category": "Design",
+                  "image": "/images/photos/interface-wireframes.webp",
+                  "readTime": "4 min read",
+                  "excerpt": "Clear labels, helpful errors, and fewer fields make forms faster and more accessible.",
+                  "intro": [
+                    "Forms are where customers do business with you: signing up, requesting a quote, submitting an application. Small design choices make a big difference to how many people finish them.",
+                    "These principles improve completion and accessibility at the same time."
+                  ],
+                  "sections": [
+                    {
+                      "heading": "Ask only what you need",
+                      "text": "Every field adds effort. Remove optional fields you never use and defer questions that can be asked later."
+                    },
+                    {
+                      "heading": "Use visible labels and clear help",
+                      "text": "Labels should stay visible while typing, and hints should explain format requirements before someone makes a mistake."
+                    },
+                    {
+                      "heading": "Write errors that help",
+                      "text": "Explain what went wrong and how to fix it, next to the field, and make sure screen readers announce it."
+                    }
+                  ],
+                  "checklist": [
+                    "Visible labels",
+                    "Logical order",
+                    "Helpful error messages",
+                    "Keyboard and screen reader testing"
+                  ],
+                  "quote": "A form is a conversation — keep it short, polite, and clear.",
+                  "closing": "Test your forms with real people, including keyboard and screen reader users, and fix the places they hesitate.",
+                  "tags": [
+                    "UX",
+                    "Accessibility",
+                    "Forms"
+                  ],
+                  "supportingImage": "/images/photos/design-workspace.webp"
+                },
+                {
+                  "slug": "technical-roadmap",
+                  "title": "Writing a technical roadmap stakeholders can read",
+                  "category": "Consulting",
+                  "image": "/images/photos/roadmap-planning.webp",
+                  "readTime": "6 min read",
+                  "excerpt": "Connect each technical change to a business outcome, a cost, and a decision.",
+                  "intro": [
+                    "Technical roadmaps often fail not because the plan is wrong, but because the people who fund it cannot follow it.",
+                    "A roadmap that connects technical work to business outcomes gets decisions made — and keeps projects on track."
+                  ],
+                  "sections": [
+                    {
+                      "heading": "Start with outcomes",
+                      "text": "Describe what each phase enables for customers or staff before describing how it will be built."
+                    },
+                    {
+                      "heading": "Show costs and risks honestly",
+                      "text": "Give ranges rather than false precision, and explain what could change them."
+                    },
+                    {
+                      "heading": "Mark the decision points",
+                      "text": "Make it clear where stakeholders will review progress and decide whether to continue, adjust, or stop."
+                    }
+                  ],
+                  "checklist": [
+                    "Business outcomes",
+                    "Phased scope",
+                    "Estimate ranges",
+                    "Decision points"
+                  ],
+                  "quote": "A roadmap is only useful if the people funding it can follow it.",
+                  "closing": "Keep the roadmap alive: revisit it after each phase and update priorities as you learn.",
+                  "tags": [
+                    "Strategy",
+                    "Roadmap",
+                    "Planning"
+                  ],
+                  "supportingImage": "/images/photos/consulting-session.webp"
+                }
+              ]
+            }
+          }
+        },
+        "Cta": {
+          "variants": {
+            "QunexTechCta1": {
+              "title": "Let’s talk about your next project.",
+              "text": "Tell us what you’re working on and what you need it to do.",
+              "button": {
+                "label": "Request a quote",
+                "url": "/request-quote"
+              }
+            }
+          }
+        },
+        "Process": {
+          "variants": {
+            "QunexTechProcess1": {
+              "items": [
+                {
+                  "title": "Discover",
+                  "text": "Understand your goals, users, and current systems.",
+                  "image": "/images/photos/consulting-session.webp"
+                },
+                {
+                  "title": "Plan",
+                  "text": "Agree on scope, priorities, and the first release.",
+                  "image": "/images/photos/roadmap-planning.webp"
+                },
+                {
+                  "title": "Build",
+                  "text": "Deliver in increments and review progress together.",
+                  "image": "/images/photos/software-developer.webp"
+                },
+                {
+                  "title": "Launch",
+                  "text": "Test, release, and hand over the tools and documentation.",
+                  "image": "/images/photos/data-center-technician.webp"
+                }
+              ]
+            }
+          }
+        },
+        "Engagements": {
+          "variants": {
+            "QunexTechEngagements1": {
+              "items": [
+                {
+                  "title": "Discovery & planning",
+                  "text": "Define requirements, review your existing systems, and agree on a roadmap.",
+                  "icon": "search"
+                },
+                {
+                  "title": "Build & launch",
+                  "text": "Design, build, and release a new product or a major improvement in stages.",
+                  "icon": "code"
+                },
+                {
+                  "title": "Ongoing improvement",
+                  "text": "Plan maintenance, support, and the next set of improvements after launch.",
+                  "icon": "settings"
+                }
+              ]
+            }
+          }
+        },
+        "Faq": {
+          "variants": {
+            "QunexTechFaq1": {
+              "items": [
+                {
+                  "q": "How do projects usually start?",
+                  "a": "With a short discovery phase. We review your goals, users, and existing systems, then agree on the scope and plan for a first release."
+                },
+                {
+                  "q": "Can you work with our existing systems?",
+                  "a": "Yes. Most of our work involves integrating with tools you already use, and we plan any migration so day-to-day work isn’t disrupted."
+                },
+                {
+                  "q": "How do we stay informed during the project?",
+                  "a": "You get regular demos of working software, a shared project board, and a named delivery lead who keeps priorities and decisions visible."
+                },
+                {
+                  "q": "Which technologies do you work with?",
+                  "a": "We choose the stack around your existing systems and team. Typical projects use React, Next.js, Node.js, Python, and the major cloud platforms."
+                },
+                {
+                  "q": "Will we own the code and documentation?",
+                  "a": "Yes. Handover is part of every engagement — code lives in your repositories and documentation is written for the people who will maintain it."
+                }
+              ]
+            }
+          }
+        },
+        "Technologies": {
+          "variants": {
+            "QunexTechTechnologies1": {
+              "items": [
+                {
+                  "title": "Frontend",
+                  "items": [
+                    {
+                      "name": "React",
+                      "icon": "react"
+                    },
+                    {
+                      "name": "Next.js",
+                      "icon": "nextjs"
+                    },
+                    {
+                      "name": "TypeScript",
+                      "icon": "typescript"
+                    },
+                    {
+                      "name": "JavaScript",
+                      "icon": "javascript"
+                    },
+                    {
+                      "name": "Tailwind CSS",
+                      "icon": "tailwind"
+                    },
+                    {
+                      "name": "Vue.js",
+                      "icon": "vue"
+                    },
+                    {
+                      "name": "Angular",
+                      "icon": "angular"
+                    }
+                  ]
+                },
+                {
+                  "title": "Backend",
+                  "items": [
+                    {
+                      "name": "Node.js",
+                      "icon": "node"
+                    },
+                    {
+                      "name": "Express",
+                      "icon": "express"
+                    },
+                    {
+                      "name": "NestJS",
+                      "icon": "nestjs"
+                    },
+                    {
+                      "name": "Python",
+                      "icon": "python"
+                    },
+                    {
+                      "name": ".NET",
+                      "icon": "dotnet"
+                    },
+                    {
+                      "name": "Laravel",
+                      "icon": "laravel"
+                    },
+                    {
+                      "name": "GraphQL",
+                      "icon": "graphql"
+                    }
+                  ]
+                },
+                {
+                  "title": "Mobile",
+                  "items": [
+                    {
+                      "name": "React Native",
+                      "icon": "react"
+                    },
+                    {
+                      "name": "Flutter",
+                      "icon": "flutter"
+                    },
+                    {
+                      "name": "Kotlin",
+                      "icon": "kotlin"
+                    },
+                    {
+                      "name": "Swift",
+                      "icon": "swift"
+                    },
+                    {
+                      "name": "Firebase",
+                      "icon": "firebase"
+                    }
+                  ]
+                },
+                {
+                  "title": "Data & AI",
+                  "items": [
+                    {
+                      "name": "PostgreSQL",
+                      "icon": "postgres"
+                    },
+                    {
+                      "name": "MySQL",
+                      "icon": "mysql"
+                    },
+                    {
+                      "name": "MongoDB",
+                      "icon": "mongodb"
+                    },
+                    {
+                      "name": "Redis",
+                      "icon": "redis"
+                    },
+                    {
+                      "name": "TensorFlow",
+                      "icon": "tensorflow"
+                    },
+                    {
+                      "name": "PyTorch",
+                      "icon": "pytorch"
+                    },
+                    {
+                      "name": "LangChain",
+                      "icon": "langchain"
+                    }
+                  ]
+                },
+                {
+                  "title": "Cloud & DevOps",
+                  "items": [
+                    {
+                      "name": "AWS",
+                      "icon": "aws"
+                    },
+                    {
+                      "name": "Google Cloud",
+                      "icon": "gcp"
+                    },
+                    {
+                      "name": "Azure",
+                      "icon": "azure"
+                    },
+                    {
+                      "name": "Docker",
+                      "icon": "docker"
+                    },
+                    {
+                      "name": "Kubernetes",
+                      "icon": "kubernetes"
+                    },
+                    {
+                      "name": "Terraform",
+                      "icon": "terraform"
+                    },
+                    {
+                      "name": "GitHub Actions",
+                      "icon": "githubactions"
+                    }
+                  ]
+                },
+                {
+                  "title": "Design",
+                  "items": [
+                    {
+                      "name": "Figma",
+                      "icon": "figma"
+                    },
+                    {
+                      "name": "Framer",
+                      "icon": "framer"
+                    },
+                    {
+                      "name": "Sketch",
+                      "icon": "sketch"
+                    },
+                    {
+                      "name": "Storybook",
+                      "icon": "storybook"
+                    },
+                    {
+                      "name": "Webflow",
+                      "icon": "webflow"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "HomeHero": {
+          "variants": {
+            "QunexTechHomeHero1": {
+              "title": "Technology built to move your business forward.",
+              "subtitle": "We design and build software, modernize cloud infrastructure, and automate the work that slows teams down.",
+              "badge": "QunexTech • Software • Cloud • AI • Automation • ",
+              "countText": "Core technology services, from product design to cloud operations.",
+              "button": {
+                "label": "Explore services",
+                "url": "/services"
+              },
+              "slides": [
+                "/images/photos/engineering-team.webp",
+                "/images/photos/server-room.webp",
+                "/images/photos/team-workshop.webp"
+              ]
+            }
+          }
+        },
+        "HomeAbout": {
+          "variants": {
+            "QunexTechHomeAbout1": {
+              "eyebrow": "About QunexTech",
+              "title": "A technology partner for your next move.",
+              "text": "We bring design, engineering, and delivery together to make complex projects manageable. Start with a new product, a system that needs modernizing, or a workflow you’re ready to automate.",
+              "button": {
+                "label": "More about us",
+                "url": "/about"
+              }
+            }
+          }
+        },
+        "HomeServices": {
+          "variants": {
+            "QunexTechHomeServices1": {
+              "eyebrow": "Our services",
+              "title": "Expert services crafted for your success."
+            }
+          }
+        },
+        "HomeProcess": {
+          "variants": {
+            "QunexTechHomeProcess1": {
+              "eyebrow": "How we work",
+              "title": "Building dependable digital solutions."
+            }
+          }
+        },
+        "HomeTeam": {
+          "variants": {
+            "QunexTechHomeTeam1": {
+              "eyebrow": "Our team",
+              "title": "Meet the people behind the work."
+            }
+          }
+        },
+        "HomeProjects": {
+          "variants": {
+            "QunexTechHomeProjects1": {
+              "eyebrow": "Our projects",
+              "title": "Innovative IT solutions for every project.",
+              "text": "Sample solutions across software, cloud infrastructure, and AI automation."
+            }
+          }
+        },
+        "HomeTechnologies": {
+          "variants": {
+            "QunexTechHomeTechnologies1": {
+              "eyebrow": "Technologies",
+              "title": "Modern tools for dependable products.",
+              "text": "We pick proven, well-supported technologies that fit your team and the systems you already run."
+            }
+          }
+        },
+        "HomeBlog": {
+          "variants": {
+            "QunexTechHomeBlog1": {
+              "eyebrow": "Our blog",
+              "title": "Smart ideas for your next build."
+            }
+          }
+        },
+        "AboutIntro": {
+          "variants": {
+            "QunexTechAboutIntro1": {
+              "eyebrow": "About us",
+              "title": "Your trusted partner in digital innovation.",
+              "text": "QunexTech brings design, engineering, cloud, and automation together so complex projects stay manageable — whether you are launching a new product, modernizing a system, or automating a workflow.",
+              "points": [
+                "One team from discovery and design through build, launch, and support.",
+                "Plain-language plans, regular demos, and documentation you keep."
+              ]
+            }
+          }
+        },
+        "AboutMission": {
+          "variants": {
+            "QunexTechAboutMission1": {
+              "items": [
+                {
+                  "title": "Our mission",
+                  "text": "Make dependable technology accessible to growing businesses by pairing senior expertise with a clear, collaborative way of working.",
+                  "icon": "target"
+                },
+                {
+                  "title": "Our vision",
+                  "text": "A world where every team has software that fits the way they work — and the confidence to keep improving it.",
+                  "icon": "eye"
+                },
+                {
+                  "title": "Our values",
+                  "text": "Clarity over jargon, quality over shortcuts, and long-term partnerships over one-off projects.",
+                  "icon": "heart"
+                }
+              ]
+            }
+          }
+        },
+        "AboutExpertise": {
+          "variants": {
+            "QunexTechAboutExpertise1": {
+              "eyebrow": "Our expertise",
+              "title": "Delivering software, cloud services and automation that help businesses grow.",
+              "text": "We build custom software and modern infrastructure that help businesses innovate, operate efficiently, and stay ahead."
+            }
+          }
+        },
+        "WhyChooseUsIntro": {
+          "variants": {
+            "QunexTechWhyChooseUsIntro1": {
+              "eyebrow": "Why QunexTech",
+              "title": "A partner that makes complex projects feel manageable.",
+              "text": "Technology projects fail when priorities are unclear, communication is patchy, and handover is an afterthought. We’ve built our way of working to avoid exactly that.",
+              "points": [
+                "Senior people on every project",
+                "Working software every sprint",
+                "Transparent scope and budgets",
+                "Documentation and handover included"
+              ]
+            }
+          }
+        },
+        "WhyChooseUsReasons": {
+          "variants": {
+            "QunexTechWhyChooseUsReasons1": {
+              "items": [
+                {
+                  "title": "Senior, hands-on team",
+                  "text": "The people you meet in discovery are the people who design and build your product.",
+                  "icon": "users"
+                },
+                {
+                  "title": "Clear, honest estimates",
+                  "text": "Phased plans with ranges and assumptions spelled out, so budgets don’t surprise you.",
+                  "icon": "chart"
+                },
+                {
+                  "title": "Visible progress",
+                  "text": "Regular demos of working software and a shared board instead of status reports.",
+                  "icon": "eye"
+                },
+                {
+                  "title": "Quality built in",
+                  "text": "Code reviews, automated tests, and accessibility checks are part of every release.",
+                  "icon": "shield"
+                },
+                {
+                  "title": "You own everything",
+                  "text": "Code in your repositories, documented systems, and runbooks your team can use.",
+                  "icon": "award"
+                },
+                {
+                  "title": "Support after launch",
+                  "text": "Monitoring, updates, and improvements so your product keeps getting better.",
+                  "icon": "headset"
+                }
+              ]
+            }
+          }
+        },
+        "WhyChooseUsComparison": {
+          "variants": {
+            "QunexTechWhyChooseUsComparison1": {
+              "title": "How we compare.",
+              "columns": [
+                "QunexTech",
+                "Typical agency"
+              ],
+              "rows": [
+                [
+                  "Senior team throughout the project",
+                  true,
+                  false
+                ],
+                [
+                  "Working demos every sprint",
+                  true,
+                  false
+                ],
+                [
+                  "Fixed-scope discovery before you commit",
+                  true,
+                  false
+                ],
+                [
+                  "Code and documentation owned by you",
+                  true,
+                  true
+                ],
+                [
+                  "Accessibility and testing included",
+                  true,
+                  false
+                ],
+                [
+                  "Post-launch support plans",
+                  true,
+                  true
+                ]
+              ]
+            }
+          }
+        },
+        "WhyChooseUsCommitments": {
+          "variants": {
+            "QunexTechWhyChooseUsCommitments1": {
+              "items": [
+                {
+                  "title": "We reply within one business day",
+                  "text": "Every inquiry gets a response from a real person, usually the same day."
+                },
+                {
+                  "title": "We explain trade-offs in plain language",
+                  "text": "You’ll always know what an option costs, what it risks, and what it enables."
+                },
+                {
+                  "title": "We leave you better equipped",
+                  "text": "Handover sessions, documentation, and runbooks are part of every engagement."
+                }
+              ]
+            }
+          }
+        },
+        "TeamIntro": {
+          "variants": {
+            "QunexTechTeamIntro1": {
+              "eyebrow": "Our people",
+              "title": "A small, senior team that builds with you.",
+              "text": "We keep our team deliberately small so that every client works with experienced people. Designers, engineers, and delivery specialists collaborate on every project from day one."
+            }
+          }
+        },
+        "TeamMembers": {
+          "variants": {
+            "QunexTechTeamMembers1": {
+              "items": [
+                {
+                  "name": "Rohan Kapoor",
+                  "role": "Founder & Delivery Lead",
+                  "image": "/images/team/portrait-suited-professional.webp",
+                  "bio": "Rohan keeps every engagement focused on outcomes — shaping scope with clients, planning releases, and making sure handover is complete.",
+                  "skills": [
+                    "Delivery planning",
+                    "Client partnerships",
+                    "Product strategy"
+                  ],
+                  "slug": "rohan-kapoor",
+                  "tag": "founder",
+                  "experience": "12+ years",
+                  "location": "Noida, India",
+                  "email": "rohan@qunextech.com",
+                  "quote": "Good software starts with a clear problem and an honest plan.",
+                  "about": [
+                    "Rohan founded QunexTech after a decade of leading delivery teams for product companies and enterprises. He saw too many projects fail not because of technology, but because of unclear scope and poor communication.",
+                    "Today he works directly with clients during discovery, shapes engagement plans, and keeps every project accountable to the outcomes it was started for. He is the first call when priorities change."
+                  ],
+                  "expertise": [
+                    {
+                      "label": "Delivery planning",
+                      "value": 95
+                    },
+                    {
+                      "label": "Client partnerships",
+                      "value": 92
+                    },
+                    {
+                      "label": "Product strategy",
+                      "value": 88
+                    },
+                    {
+                      "label": "Team leadership",
+                      "value": 90
+                    }
+                  ],
+                  "highlights": [
+                    "Led 60+ product launches across five industries",
+                    "Built QunexTech’s fixed-scope discovery process",
+                    "Mentors first-time founders on technical planning",
+                    "Speaker at regional startup and SaaS meetups"
+                  ],
+                  "socials": [
+                    {
+                      "platform": "facebook",
+                      "label": "Facebook",
+                      "url": "https://www.facebook.com/"
+                    },
+                    {
+                      "platform": "x",
+                      "label": "X",
+                      "url": "https://x.com/"
+                    },
+                    {
+                      "platform": "instagram",
+                      "label": "Instagram",
+                      "url": "https://www.instagram.com/"
+                    },
+                    {
+                      "platform": "linkedin",
+                      "label": "LinkedIn",
+                      "url": "https://www.linkedin.com/"
+                    }
+                  ]
+                },
+                {
+                  "name": "Arjun Mehta",
+                  "role": "Solutions Architect",
+                  "image": "/images/team/portrait-studio-professional.webp",
+                  "bio": "Arjun designs the architecture behind our builds, from integrations and data flows to the cloud platforms they run on.",
+                  "skills": [
+                    "System architecture",
+                    "Integrations",
+                    "Technical reviews"
+                  ],
+                  "slug": "arjun-mehta",
+                  "tag": "architect",
+                  "experience": "10+ years",
+                  "location": "Noida, India",
+                  "email": "arjun@qunextech.com",
+                  "quote": "The best architecture is the simplest one that will still work in three years.",
+                  "about": [
+                    "Arjun designs the technical foundation of our projects — system boundaries, data models, integrations and the infrastructure that carries them.",
+                    "Before joining QunexTech he worked on high-traffic commerce and fintech platforms, where reliability and clear documentation were non-negotiable. He brings the same discipline to every build."
+                  ],
+                  "expertise": [
+                    {
+                      "label": "System design",
+                      "value": 95
+                    },
+                    {
+                      "label": "API & integrations",
+                      "value": 92
+                    },
+                    {
+                      "label": "Cloud architecture",
+                      "value": 88
+                    },
+                    {
+                      "label": "Security reviews",
+                      "value": 84
+                    }
+                  ],
+                  "highlights": [
+                    "Architected platforms serving millions of monthly requests",
+                    "Led legacy-to-cloud migrations with zero data loss",
+                    "Writes the architecture decision records for every project",
+                    "AWS Certified Solutions Architect"
+                  ],
+                  "socials": [
+                    {
+                      "platform": "facebook",
+                      "label": "Facebook",
+                      "url": "https://www.facebook.com/"
+                    },
+                    {
+                      "platform": "x",
+                      "label": "X",
+                      "url": "https://x.com/"
+                    },
+                    {
+                      "platform": "instagram",
+                      "label": "Instagram",
+                      "url": "https://www.instagram.com/"
+                    },
+                    {
+                      "platform": "linkedin",
+                      "label": "LinkedIn",
+                      "url": "https://www.linkedin.com/"
+                    }
+                  ]
+                },
+                {
+                  "name": "Meera Nair",
+                  "role": "Lead Software Engineer",
+                  "image": "/images/team/portrait-office-workspace.webp",
+                  "bio": "Meera leads our engineering practice, setting the standards for code quality, testing, and reliable releases.",
+                  "skills": [
+                    "Full-stack development",
+                    "Code quality",
+                    "Mentoring"
+                  ],
+                  "slug": "meera-nair",
+                  "tag": "developer",
+                  "experience": "8+ years",
+                  "location": "Bengaluru, India",
+                  "email": "meera@qunextech.com",
+                  "quote": "Readable code is a gift to the next person — usually your future self.",
+                  "about": [
+                    "Meera leads our engineering team day to day: reviewing code, setting standards, and making sure each sprint ships working, tested software.",
+                    "She is happiest deep in a React or Node codebase, and equally comfortable pairing with a junior developer or untangling a tricky performance issue."
+                  ],
+                  "expertise": [
+                    {
+                      "label": "React & Next.js",
+                      "value": 95
+                    },
+                    {
+                      "label": "Node.js & APIs",
+                      "value": 90
+                    },
+                    {
+                      "label": "Testing & QA",
+                      "value": 86
+                    },
+                    {
+                      "label": "Performance tuning",
+                      "value": 88
+                    }
+                  ],
+                  "highlights": [
+                    "Introduced automated testing across all client projects",
+                    "Maintains our internal component library",
+                    "Cut average page load times by 40% on recent rebuilds",
+                    "Runs monthly engineering knowledge-sharing sessions"
+                  ],
+                  "socials": [
+                    {
+                      "platform": "facebook",
+                      "label": "Facebook",
+                      "url": "https://www.facebook.com/"
+                    },
+                    {
+                      "platform": "x",
+                      "label": "X",
+                      "url": "https://x.com/"
+                    },
+                    {
+                      "platform": "instagram",
+                      "label": "Instagram",
+                      "url": "https://www.instagram.com/"
+                    },
+                    {
+                      "platform": "linkedin",
+                      "label": "LinkedIn",
+                      "url": "https://www.linkedin.com/"
+                    }
+                  ]
+                },
+                {
+                  "name": "Ananya Sharma",
+                  "role": "Product Designer",
+                  "image": "/images/team/portrait-at-work.webp",
+                  "bio": "Ananya turns research into clear, accessible interfaces and maintains the design systems our teams build from.",
+                  "skills": [
+                    "UX research",
+                    "Interface design",
+                    "Design systems"
+                  ],
+                  "slug": "ananya-sharma",
+                  "tag": "design",
+                  "experience": "7+ years",
+                  "location": "Noida, India",
+                  "email": "ananya@qunextech.com",
+                  "quote": "If people need a manual to use it, the design isn’t finished.",
+                  "about": [
+                    "Ananya turns business goals into interfaces people understand at first glance. She runs user research, maps journeys, and builds the design systems our developers work from.",
+                    "She cares about accessibility as much as aesthetics, and every project she leads is tested with real users before launch."
+                  ],
+                  "expertise": [
+                    {
+                      "label": "UI design",
+                      "value": 95
+                    },
+                    {
+                      "label": "UX research",
+                      "value": 90
+                    },
+                    {
+                      "label": "Design systems",
+                      "value": 92
+                    },
+                    {
+                      "label": "Accessibility",
+                      "value": 86
+                    }
+                  ],
+                  "highlights": [
+                    "Designed dashboards used daily by 10,000+ staff",
+                    "Built reusable design systems in Figma for 15+ products",
+                    "Leads accessibility reviews against WCAG guidelines",
+                    "Runs usability testing on every major release"
+                  ],
+                  "socials": [
+                    {
+                      "platform": "facebook",
+                      "label": "Facebook",
+                      "url": "https://www.facebook.com/"
+                    },
+                    {
+                      "platform": "x",
+                      "label": "X",
+                      "url": "https://x.com/"
+                    },
+                    {
+                      "platform": "instagram",
+                      "label": "Instagram",
+                      "url": "https://www.instagram.com/"
+                    },
+                    {
+                      "platform": "linkedin",
+                      "label": "LinkedIn",
+                      "url": "https://www.linkedin.com/"
+                    }
+                  ]
+                },
+                {
+                  "name": "Priya Iyer",
+                  "role": "Cloud & DevOps Engineer",
+                  "image": "/images/team/portrait-smart-casual.webp",
+                  "bio": "Priya automates infrastructure and release pipelines so the products we build are easy to deploy, monitor, and scale.",
+                  "skills": [
+                    "Cloud platforms",
+                    "CI/CD",
+                    "Observability"
+                  ],
+                  "slug": "priya-iyer",
+                  "tag": "devops",
+                  "experience": "7+ years",
+                  "location": "Pune, India",
+                  "email": "priya@qunextech.com",
+                  "quote": "Deployments should be boring. Boring means reliable.",
+                  "about": [
+                    "Priya builds and runs the pipelines and cloud environments our projects depend on. From infrastructure as code to monitoring and alerts, she makes sure releases are repeatable and safe.",
+                    "She also helps clients reduce cloud costs and plan for growth, so systems keep performing as traffic increases."
+                  ],
+                  "expertise": [
+                    {
+                      "label": "AWS & Azure",
+                      "value": 92
+                    },
+                    {
+                      "label": "CI/CD pipelines",
+                      "value": 95
+                    },
+                    {
+                      "label": "Docker & Kubernetes",
+                      "value": 88
+                    },
+                    {
+                      "label": "Monitoring",
+                      "value": 86
+                    }
+                  ],
+                  "highlights": [
+                    "Automated deployments for every active client project",
+                    "Reduced client cloud bills by up to 35%",
+                    "Set up 24/7 monitoring and incident runbooks",
+                    "Certified Kubernetes Administrator"
+                  ],
+                  "socials": [
+                    {
+                      "platform": "facebook",
+                      "label": "Facebook",
+                      "url": "https://www.facebook.com/"
+                    },
+                    {
+                      "platform": "x",
+                      "label": "X",
+                      "url": "https://x.com/"
+                    },
+                    {
+                      "platform": "instagram",
+                      "label": "Instagram",
+                      "url": "https://www.instagram.com/"
+                    },
+                    {
+                      "platform": "linkedin",
+                      "label": "LinkedIn",
+                      "url": "https://www.linkedin.com/"
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "TeamDisciplines": {
+          "variants": {
+            "QunexTechTeamDisciplines1": {
+              "items": [
+                {
+                  "title": "Product & design",
+                  "text": "Research workflows, prototype ideas, and design accessible interfaces.",
+                  "icon": "design"
+                },
+                {
+                  "title": "Engineering",
+                  "text": "Build applications, integrate systems, and take releases into production.",
+                  "icon": "code"
+                },
+                {
+                  "title": "Cloud & delivery",
+                  "text": "Automate infrastructure, plan releases, and keep handover clear throughout.",
+                  "icon": "cloud"
+                }
+              ]
+            }
+          }
+        },
+        "TeamValues": {
+          "variants": {
+            "QunexTechTeamValues1": {
+              "items": [
+                {
+                  "title": "Curiosity",
+                  "text": "We ask why before we decide how."
+                },
+                {
+                  "title": "Ownership",
+                  "text": "We take responsibility for outcomes, not just tasks."
+                },
+                {
+                  "title": "Craft",
+                  "text": "We care about the details users notice — and the ones they don’t."
+                },
+                {
+                  "title": "Candour",
+                  "text": "We share bad news early and explain options clearly."
+                }
+              ]
+            }
+          }
+        },
+        "TeamDetail": {
+          "variants": {
+            "QunexTechTeamDetail1": {
+              "aboutTitle": "About",
+              "expertiseTitle": "Skills & expertise",
+              "highlightsTitle": "Career highlights",
+              "contactTitle": "Get in touch",
+              "othersEyebrow": "Our team",
+              "othersTitle": "Meet the rest of the team.",
+              "labels": {
+                "experience": "Experience",
+                "location": "Location",
+                "email": "Email",
+                "role": "Role"
+              }
+            }
+          }
+        },
+        "TeamPhotoLabel": {
+          "variants": {
+            "QunexTechTeamPhotoLabel1": {
+              "items": "Representative photo"
+            }
+          }
+        },
+        "CareersIntro": {
+          "variants": {
+            "QunexTechCareersIntro1": {
+              "eyebrow": "Life at QunexTech",
+              "title": "Do the best work of your career.",
+              "text": "We’re a team of designers, engineers, and delivery specialists who enjoy solving real problems for real businesses. You’ll work on varied projects, learn from senior colleagues, and see the impact of your work.",
+              "points": [
+                "Varied client projects across industries",
+                "Small teams with real ownership",
+                "Mentoring and a learning budget"
+              ]
+            }
+          }
+        },
+        "CareersBenefits": {
+          "variants": {
+            "QunexTechCareersBenefits1": {
+              "items": [
+                {
+                  "title": "Flexible work",
+                  "text": "Hybrid and remote options with core collaboration hours.",
+                  "icon": "laptop"
+                },
+                {
+                  "title": "Learning budget",
+                  "text": "Annual budget for courses, books, certifications, and conferences.",
+                  "icon": "book"
+                },
+                {
+                  "title": "Health cover",
+                  "text": "Medical insurance for you and your family.",
+                  "icon": "heart"
+                },
+                {
+                  "title": "Modern equipment",
+                  "text": "A quality laptop and the tools you need to do great work.",
+                  "icon": "code"
+                },
+                {
+                  "title": "Paid time off",
+                  "text": "Generous leave plus public holidays and a year-end break.",
+                  "icon": "calendar"
+                },
+                {
+                  "title": "Team time",
+                  "text": "Regular team lunches, offsites, and knowledge-sharing sessions.",
+                  "icon": "coffee"
+                }
+              ]
+            }
+          }
+        },
+        "CareersHiring": {
+          "variants": {
+            "QunexTechCareersHiring1": {
+              "items": [
+                {
+                  "title": "Apply",
+                  "text": "Send your CV or portfolio and a short note about what you’d like to work on."
+                },
+                {
+                  "title": "Intro call",
+                  "text": "A 30-minute conversation about your experience and our projects."
+                },
+                {
+                  "title": "Practical task",
+                  "text": "A small, paid exercise or portfolio walkthrough relevant to the role."
+                },
+                {
+                  "title": "Meet the team",
+                  "text": "Meet the people you’d work with, then receive our decision within a week."
+                }
+              ]
+            }
+          }
+        },
+        "CareersJobs": {
+          "variants": {
+            "QunexTechCareersJobs1": {
+              "items": [
+                {
+                  "slug": "senior-full-stack-developer",
+                  "title": "Senior Full-Stack Developer",
+                  "department": "Engineering",
+                  "type": "Full-time",
+                  "location": "Hybrid · Noida",
+                  "experience": "5+ years",
+                  "summary": "Build and ship web platforms for clients across industries, owning features from database to interface.",
+                  "about": "You will work in a small, senior team delivering custom web applications. You’ll take features from discovery to production, review code, and help shape the technical direction of each project.",
+                  "responsibilities": [
+                    "Design and build features across React/Next.js front ends and Node.js services",
+                    "Model data and design APIs that are easy to extend and test",
+                    "Write automated tests and contribute to CI/CD pipelines",
+                    "Review pull requests and mentor less experienced developers",
+                    "Join client workshops to clarify requirements and trade-offs"
+                  ],
+                  "requirements": [
+                    "5+ years building production web applications",
+                    "Strong TypeScript, React, and Node.js experience",
+                    "Comfort with SQL databases and API design",
+                    "Clear written and spoken communication"
+                  ],
+                  "niceToHave": [
+                    "Experience with Next.js App Router",
+                    "Cloud deployment experience (AWS, GCP, or Azure)",
+                    "Exposure to accessibility standards"
+                  ]
+                },
+                {
+                  "slug": "ui-ux-designer",
+                  "title": "UI/UX Designer",
+                  "department": "Design",
+                  "type": "Full-time",
+                  "location": "Hybrid · Noida",
+                  "experience": "3+ years",
+                  "summary": "Research, prototype, and design accessible interfaces for web and mobile products.",
+                  "about": "You will lead design for client projects — running research, mapping journeys, prototyping flows, and building the design systems our engineers use.",
+                  "responsibilities": [
+                    "Plan and run user interviews and usability tests",
+                    "Create journey maps, wireframes, and interactive prototypes",
+                    "Design polished, accessible interfaces for web and mobile",
+                    "Build and document components in our design systems",
+                    "Collaborate closely with engineers during the build"
+                  ],
+                  "requirements": [
+                    "3+ years of product or UX design experience",
+                    "A portfolio showing process as well as final screens",
+                    "Strong Figma skills including components and variables",
+                    "Working knowledge of accessibility guidelines"
+                  ],
+                  "niceToHave": [
+                    "Experience designing complex B2B tools",
+                    "Basic HTML/CSS knowledge",
+                    "Workshop facilitation experience"
+                  ]
+                },
+                {
+                  "slug": "devops-engineer",
+                  "title": "DevOps Engineer",
+                  "department": "Cloud",
+                  "type": "Full-time",
+                  "location": "Remote · India",
+                  "experience": "3+ years",
+                  "summary": "Automate infrastructure, build release pipelines, and keep client platforms observable and reliable.",
+                  "about": "You will design and maintain cloud environments for client products, turning manual processes into code and making releases fast and safe.",
+                  "responsibilities": [
+                    "Define infrastructure as code for new and existing platforms",
+                    "Build CI/CD pipelines with automated checks and rollbacks",
+                    "Set up monitoring, logging, and alerting",
+                    "Plan and execute cloud migrations",
+                    "Write runbooks and hand over environments to client teams"
+                  ],
+                  "requirements": [
+                    "3+ years working with a major cloud provider",
+                    "Hands-on Terraform or similar IaC tooling",
+                    "Experience with Docker and container orchestration",
+                    "Solid Linux and networking fundamentals"
+                  ],
+                  "niceToHave": [
+                    "Kubernetes in production",
+                    "Security and cost-optimization experience",
+                    "Cloud certifications"
+                  ]
+                },
+                {
+                  "slug": "business-analyst-intern",
+                  "title": "Business Analyst Intern",
+                  "department": "Delivery",
+                  "type": "Internship · 6 months",
+                  "location": "On-site · Noida",
+                  "experience": "Students & graduates",
+                  "summary": "Learn how software projects are scoped and delivered while supporting our delivery team.",
+                  "about": "This internship is a hands-on introduction to software delivery. You’ll support discovery workshops, document requirements, and help keep projects organized.",
+                  "responsibilities": [
+                    "Take notes in discovery workshops and client calls",
+                    "Document user stories and acceptance criteria",
+                    "Maintain project boards and status reports",
+                    "Help test features before release"
+                  ],
+                  "requirements": [
+                    "Final-year student or recent graduate",
+                    "Strong written English and attention to detail",
+                    "Curiosity about how software is built",
+                    "Comfort with spreadsheets and documentation tools"
+                  ],
+                  "niceToHave": [
+                    "Basic SQL knowledge",
+                    "Experience with Jira, Linear, or Notion",
+                    "A project or internship you can tell us about"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "CareersOffer": {
+          "variants": {
+            "QunexTechCareersOffer1": {
+              "items": [
+                "Competitive salary reviewed every year",
+                "Medical insurance and paid leave",
+                "Annual learning and certification budget",
+                "Hybrid working and flexible hours"
+              ]
+            }
+          }
+        },
+        "AwardsIntro": {
+          "variants": {
+            "QunexTechAwardsIntro1": {
+              "eyebrow": "Recognition",
+              "title": "Recognized for work that makes a difference.",
+              "text": "Awards are never the goal, but they’re a welcome sign that our approach — clear plans, quality engineering, and honest communication — is working for the people we build with."
+            }
+          }
+        },
+        "AwardsAwards": {
+          "variants": {
+            "QunexTechAwardsAwards1": {
+              "items": [
+                {
+                  "year": "2025",
+                  "title": "Best Custom Software Partner",
+                  "org": "Regional IT Excellence Awards",
+                  "category": "Software",
+                  "text": "Recognized for delivering business-critical web platforms on schedule with complete handover documentation."
+                },
+                {
+                  "year": "2025",
+                  "title": "Cloud Modernization Project of the Year",
+                  "org": "Digital Infrastructure Forum",
+                  "category": "Cloud",
+                  "text": "Awarded for a phased migration that moved a legacy platform to the cloud without unplanned downtime."
+                },
+                {
+                  "year": "2024",
+                  "title": "Excellence in Accessible Design",
+                  "org": "Inclusive Digital Awards",
+                  "category": "Design",
+                  "text": "Honoured for a customer portal redesign built around accessibility testing with real users."
+                },
+                {
+                  "year": "2024",
+                  "title": "Emerging AI Automation Partner",
+                  "org": "Enterprise Automation Summit",
+                  "category": "AI",
+                  "text": "Shortlisted and awarded for practical automation that keeps people in control of key decisions."
+                },
+                {
+                  "year": "2023",
+                  "title": "Top Rated Development Team",
+                  "org": "Client Satisfaction Survey",
+                  "category": "Delivery",
+                  "text": "Recognized for consistently high client ratings on communication, quality, and reliability."
+                }
+              ]
+            }
+          }
+        },
+        "AwardsStandards": {
+          "variants": {
+            "QunexTechAwardsStandards1": {
+              "items": [
+                {
+                  "title": "Secure development",
+                  "text": "Code reviews, dependency scanning, and least-privilege access on every project.",
+                  "icon": "shield"
+                },
+                {
+                  "title": "Accessibility first",
+                  "text": "Interfaces designed and tested against WCAG guidelines.",
+                  "icon": "users"
+                },
+                {
+                  "title": "Quality assurance",
+                  "text": "Automated tests and staged releases before anything reaches production.",
+                  "icon": "check"
+                },
+                {
+                  "title": "Data protection",
+                  "text": "Careful handling of client data with clear agreements and audit trails.",
+                  "icon": "layers"
+                }
+              ]
+            }
+          }
+        },
+        "AwardsMilestones": {
+          "variants": {
+            "QunexTechAwardsMilestones1": {
+              "items": [
+                {
+                  "year": "2021",
+                  "title": "QunexTech founded",
+                  "text": "Started as a small product and engineering studio."
+                },
+                {
+                  "year": "2022",
+                  "title": "Cloud practice launched",
+                  "text": "Added cloud migration and DevOps services."
+                },
+                {
+                  "year": "2023",
+                  "title": "Design team expanded",
+                  "text": "Built a dedicated UX research and design practice."
+                },
+                {
+                  "year": "2024",
+                  "title": "AI & automation services",
+                  "text": "Introduced practical automation with human review."
+                },
+                {
+                  "year": "2025",
+                  "title": "Six core services",
+                  "text": "Grew into a full-service technology partner."
+                }
+              ]
+            }
+          }
+        },
+        "TestimonialsIntro": {
+          "variants": {
+            "QunexTechTestimonialsIntro1": {
+              "eyebrow": "Client feedback",
+              "title": "What our clients say about working with us.",
+              "text": "We measure success by the outcomes our clients see after launch — and by whether they’d work with us again."
+            }
+          }
+        },
+        "TestimonialsItems": {
+          "variants": {
+            "QunexTechTestimonialsItems1": {
+              "items": [
+                {
+                  "quote": "QunexTech helped us replace three spreadsheets and a shared inbox with one workspace. Approvals that used to take days now happen the same afternoon.",
+                  "name": "Neha Gupta",
+                  "role": "Operations Manager",
+                  "company": "Retail distribution company",
+                  "service": "Software Development",
+                  "rating": 5
+                },
+                {
+                  "quote": "Our releases went from a stressful monthly event to something we do several times a week. The runbooks they left behind are genuinely useful.",
+                  "name": "Karan Malhotra",
+                  "role": "Head of Engineering",
+                  "company": "SaaS startup",
+                  "service": "Cloud & DevOps",
+                  "rating": 5
+                },
+                {
+                  "quote": "The document intake workflow saves our team hours every week, and the review step means we still trust every record that goes into the system.",
+                  "name": "Sana Qureshi",
+                  "role": "Finance Lead",
+                  "company": "Professional services firm",
+                  "service": "AI & Automation",
+                  "rating": 5
+                },
+                {
+                  "quote": "They spent real time with our technicians before designing anything. The app works offline on site, which was the one thing we couldn’t compromise on.",
+                  "name": "Vikram Singh",
+                  "role": "Field Service Director",
+                  "company": "Facilities management company",
+                  "service": "Mobile App Development",
+                  "rating": 5
+                },
+                {
+                  "quote": "Usability testing changed our priorities completely. The redesigned portal has cut support requests and our customers actually like using it.",
+                  "name": "Aisha Khan",
+                  "role": "Product Owner",
+                  "company": "Customer portal team",
+                  "service": "UI/UX Design",
+                  "rating": 4
+                },
+                {
+                  "quote": "The roadmap gave our board a clear, phased plan instead of a risky rewrite. We approved phase one the same week.",
+                  "name": "Rahul Verma",
+                  "role": "COO",
+                  "company": "Logistics company",
+                  "service": "IT Consulting",
+                  "rating": 5
+                }
+              ]
+            }
+          }
+        },
+        "TestimonialsOutcomes": {
+          "variants": {
+            "QunexTechTestimonialsOutcomes1": {
+              "items": [
+                {
+                  "value": 6,
+                  "suffix": "",
+                  "label": "Services clients rely on"
+                },
+                {
+                  "value": 4,
+                  "suffix": "",
+                  "label": "Clear delivery stages"
+                },
+                {
+                  "value": 1,
+                  "suffix": " day",
+                  "label": "Typical reply time"
+                }
+              ]
+            }
+          }
+        },
+        "FaqIntro": {
+          "variants": {
+            "QunexTechFaqIntro1": {
+              "eyebrow": "FAQs",
+              "title": "Questions, answered.",
+              "text": "Everything you need to know about starting, running, and supporting a project with QunexTech."
+            }
+          }
+        },
+        "FaqGroups": {
+          "variants": {
+            "QunexTechFaqGroups1": {
+              "items": [
+                {
+                  "title": "Getting started",
+                  "icon": "rocket",
+                  "items": [
+                    {
+                      "q": "How do projects usually start?",
+                      "a": "With a short discovery phase. We review your goals, users, and existing systems, then agree on the scope and plan for a first release."
+                    },
+                    {
+                      "q": "Can you work with our existing systems?",
+                      "a": "Yes. Most of our work involves integrating with tools you already use, and we plan any migration so day-to-day work isn’t disrupted."
+                    },
+                    {
+                      "q": "Do you sign NDAs?",
+                      "a": "Yes. We’re happy to sign a mutual NDA before you share detailed information about your product or business."
+                    },
+                    {
+                      "q": "What do you need from us to begin?",
+                      "a": "A short description of the problem, who uses the system, any existing tools or documents, and a contact person who can make decisions."
+                    }
+                  ]
+                },
+                {
+                  "title": "Pricing & contracts",
+                  "icon": "wallet",
+                  "items": [
+                    {
+                      "q": "How do you price projects?",
+                      "a": "Fixed-scope phases work well for discovery and clearly defined builds. For evolving products we offer monthly team engagements with a capped budget."
+                    },
+                    {
+                      "q": "Can we start small?",
+                      "a": "Absolutely. Many clients begin with a two to four week discovery or prototype before committing to a full build."
+                    },
+                    {
+                      "q": "How are payments scheduled?",
+                      "a": "Usually by milestone for fixed-scope work and monthly in arrears for ongoing engagements. Terms are agreed in the proposal."
+                    }
+                  ]
+                },
+                {
+                  "title": "Delivery & process",
+                  "icon": "layers",
+                  "items": [
+                    {
+                      "q": "How do we stay informed during the project?",
+                      "a": "You get regular demos of working software, a shared project board, and a named delivery lead who keeps priorities and decisions visible."
+                    },
+                    {
+                      "q": "Which technologies do you work with?",
+                      "a": "We choose the stack around your existing systems and team. Typical projects use React, Next.js, Node.js, Python, and the major cloud platforms."
+                    },
+                    {
+                      "q": "How long does a typical project take?",
+                      "a": "A focused first release often takes 8–12 weeks. We break larger programmes into phases so you see value early."
+                    },
+                    {
+                      "q": "How do you handle changes in scope?",
+                      "a": "We keep a prioritized backlog. New ideas are estimated and you decide what to add, swap, or defer — no surprises on the invoice."
+                    }
+                  ]
+                },
+                {
+                  "title": "Support & ownership",
+                  "icon": "headset",
+                  "items": [
+                    {
+                      "q": "Will we own the code and documentation?",
+                      "a": "Yes. Handover is part of every engagement — code lives in your repositories and documentation is written for the people who will maintain it."
+                    },
+                    {
+                      "q": "Do you offer support after launch?",
+                      "a": "Yes. We offer support and improvement plans covering monitoring, updates, bug fixes, and a set amount of new development each month."
+                    },
+                    {
+                      "q": "Can our in-house team take over later?",
+                      "a": "That’s often the goal. We pair with your developers, document the system, and run handover sessions before stepping back."
+                    }
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "ContactIntro": {
+          "variants": {
+            "QunexTechContactIntro1": {
+              "eyebrow": "Contact us",
+              "title": "Let’s start a conversation.",
+              "text": "Whether you have a detailed brief or just an idea, we’d love to hear from you. Send us a message and we’ll reply within one business day."
+            }
+          }
+        },
+        "ContactOptions": {
+          "variants": {
+            "QunexTechContactOptions1": {
+              "items": [
+                {
+                  "title": "Start a project",
+                  "text": "Share your scope, budget, and timeline for a tailored proposal.",
+                  "icon": "rocket",
+                  "link": {
+                    "label": "Request a quote",
+                    "url": "/request-quote"
+                  }
+                },
+                {
+                  "title": "Join the team",
+                  "text": "See our open roles and send us your application.",
+                  "icon": "briefcase",
+                  "link": {
+                    "label": "View careers",
+                    "url": "/careers"
+                  }
+                },
+                {
+                  "title": "Browse answers",
+                  "text": "Find answers to common questions about how we work.",
+                  "icon": "search",
+                  "link": {
+                    "label": "Read FAQs",
+                    "url": "/faq"
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "RequestQuoteIntro": {
+          "variants": {
+            "QunexTechRequestQuoteIntro1": {
+              "eyebrow": "Request a quote",
+              "title": "Tell us about your project.",
+              "text": "The more you share, the more useful our first conversation will be. All details are kept confidential."
+            }
+          }
+        },
+        "RequestQuoteNext": {
+          "variants": {
+            "QunexTechRequestQuoteNext1": {
+              "items": [
+                {
+                  "title": "We review your brief",
+                  "text": "A senior team member reads your request and notes any questions."
+                },
+                {
+                  "title": "Discovery call",
+                  "text": "A 30–45 minute call to understand goals, users, and constraints."
+                },
+                {
+                  "title": "Proposal",
+                  "text": "A written proposal with scope, phases, timeline, and estimate ranges."
+                },
+                {
+                  "title": "Kick-off",
+                  "text": "Once you’re happy, we agree a start date and begin discovery."
+                }
+              ]
+            }
+          }
+        },
+        "ServicesAbout": {
+          "variants": {
+            "QunexTechServicesAbout1": {
+              "eyebrow": "About our services",
+              "title": "Smart IT services for growing businesses.",
+              "text": "From the first product idea to the systems your teams run every day, we combine design, engineering, cloud, and automation in one place — so projects move forward without hand-off gaps."
+            }
+          }
+        },
+        "ServicesList": {
+          "variants": {
+            "QunexTechServicesList1": {
+              "eyebrow": "Our services",
+              "title": "Innovative IT and technology service solutions."
+            }
+          }
+        },
+        "IndustriesIntro": {
+          "variants": {
+            "QunexTechIndustriesIntro1": {
+              "eyebrow": "Industries",
+              "title": "Technology shaped around your sector.",
+              "text": "Every industry has its own workflows, regulations, and customer expectations. We bring patterns that work — and adapt them to the way your business actually runs."
+            }
+          }
+        },
+        "Policies": {
+          "variants": {
+            "PrivacyPolicy": {
+              "updated": "1 December 2026",
+              "summary": "This policy explains what information we collect through this website, why we collect it, and the choices you have.",
+              "sections": [
+                {
+                  "title": "Information we collect",
+                  "paragraphs": [
+                    "We collect the information you choose to share with us through our contact, quote, and career forms — such as your name, email address, company, and message.",
+                    "Like most websites, our hosting provider may record basic technical information such as your browser type and the pages you visit, to keep the site secure and working."
+                  ]
+                },
+                {
+                  "title": "How we use your information",
+                  "paragraphs": [
+                    "We use the information you send us only to respond to your inquiry, prepare a proposal, or assess a job application."
+                  ],
+                  "list": [
+                    "Replying to questions and project inquiries",
+                    "Preparing quotes and proposals you request",
+                    "Reviewing applications for open roles",
+                    "Keeping a record of our correspondence"
+                  ]
+                },
+                {
+                  "title": "Sharing your information",
+                  "paragraphs": [
+                    "We do not sell or rent your personal information. We share it only with service providers who help us run our business (such as email hosting), and only as needed to provide those services."
+                  ]
+                },
+                {
+                  "title": "How long we keep it",
+                  "paragraphs": [
+                    "We keep inquiry information for as long as needed to respond and to maintain business records. Unsuccessful job applications are deleted within 12 months unless you ask us to keep them on file."
+                  ]
+                },
+                {
+                  "title": "Your rights",
+                  "paragraphs": [
+                    "You can ask us to access, correct, or delete the personal information we hold about you at any time."
+                  ],
+                  "list": [
+                    "Request a copy of your information",
+                    "Ask us to correct inaccurate details",
+                    "Ask us to delete your information",
+                    "Withdraw consent to future contact"
+                  ]
+                },
+                {
+                  "title": "Cookies",
+                  "paragraphs": [
+                    "This website does not use advertising or tracking cookies. Any essential cookies used by our hosting provider are needed only to deliver the site securely."
+                  ]
+                },
+                {
+                  "title": "Contact us",
+                  "paragraphs": [
+                    "If you have questions about this policy or your information, please contact us using the details on our contact page."
+                  ]
+                }
+              ]
+            },
+            "TermsPolicy": {
+              "updated": "1 December 2026",
+              "summary": "These terms describe how you may use the QunexTech website and the information on it.",
+              "sections": [
+                {
+                  "title": "Using this website",
+                  "paragraphs": [
+                    "By using this website you agree to these terms. If you do not agree, please do not use the site."
+                  ]
+                },
+                {
+                  "title": "Information on the site",
+                  "paragraphs": [
+                    "Service descriptions, project examples, and articles are provided for general information. They are not an offer to provide services on particular terms.",
+                    "Project examples on this site are concepts and reference builds that illustrate our approach."
+                  ]
+                },
+                {
+                  "title": "Engagements",
+                  "paragraphs": [
+                    "Any work we carry out is governed by a separate proposal or agreement that sets out the scope, timeline, fees, and responsibilities of both parties."
+                  ]
+                },
+                {
+                  "title": "Intellectual property",
+                  "paragraphs": [
+                    "The content, design, and branding of this website belong to QunexTech unless stated otherwise. You may share links to our pages, but please do not copy or republish content without permission."
+                  ]
+                },
+                {
+                  "title": "Your submissions",
+                  "paragraphs": [
+                    "When you send us information through a form or email, please share only details you have permission to share and that are accurate to the best of your knowledge."
+                  ],
+                  "list": [
+                    "Do not submit passwords or payment details",
+                    "Do not upload confidential third-party information",
+                    "Do not use the forms to send spam or unsolicited offers"
+                  ]
+                },
+                {
+                  "title": "Links to other websites",
+                  "paragraphs": [
+                    "Our site may link to third-party websites. We are not responsible for their content or practices."
+                  ]
+                },
+                {
+                  "title": "Limitation of liability",
+                  "paragraphs": [
+                    "We work to keep this website accurate and available, but we cannot guarantee it will always be error-free or uninterrupted. To the extent permitted by law, we are not liable for losses arising from use of the site."
+                  ]
+                },
+                {
+                  "title": "Changes to these terms",
+                  "paragraphs": [
+                    "We may update these terms from time to time. The date at the top of this page shows when they were last changed."
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      }
+    }
+  }
+}
