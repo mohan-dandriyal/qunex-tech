@@ -6,13 +6,14 @@ import { notFound } from "next/navigation";
 import { LuArrowLeft, LuArrowRight, LuQuote } from "react-icons/lu";
 import { Eyebrow, SplitTitle, reveal } from "@/components/common/motion";
 import { CtaBanner, Steps } from "@/components/common/parts";
-import { Banner, CheckList, SectionHead, Tags } from "@/components/common/shared";
+import InnerPageBanner from "@/components/common/InnerPageBanner";
+import { CheckList, SectionHead, Tags } from "@/components/common/shared";
 import PortfolioFilter from "./PortfolioFilter";
 
 export function PortfolioList() {
   return (
     <>
-      <Banner title={pageMeta("/portfolio").title} eyebrow={pageMeta("/portfolio").eyebrow} image={pageMeta("/portfolio").image} crumbs={[{ label: copy.shared.portfolio }]} />
+      <InnerPageBanner title={pageMeta("/portfolio").title} eyebrow={pageMeta("/portfolio").eyebrow} image={pageMeta("/portfolio").image} crumbs={[{ label: copy.shared.portfolio }]} />
       <section className="qt-section qt-gradient">
         <div className="qt-container">
           <div className="qt-heading is-center">
@@ -49,7 +50,7 @@ export function ProjectDetail({ slug }: { slug: string }) {
   ];
   return (
     <>
-      <Banner title={project.title} eyebrow={`${project.category} · ${project.type}`} image={project.image} crumbs={[{ label: copy.shared.portfolio, url: copy.links.portfolio }, { label: project.title }]} />
+      <InnerPageBanner title={project.title} eyebrow={`${project.category} · ${project.type}`} image={project.image} crumbs={[{ label: copy.shared.portfolio, url: copy.links.portfolio }, { label: project.title }]} />
 
       <section className="qt-section qt-gradient">
         <div className="qt-container qt-project">

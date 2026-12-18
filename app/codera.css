@@ -1,7 +1,7 @@
 /* QunexTech — Codera-style design system (orange #fa510f on navy #101824). */
 :root {
-  --primary     : #fa510f;
-  --primary-dark: #e0430a;
+  --primary     : #099dfb;
+  --primary-dark: #099dfb;
   --secondary   : #101824;
   --body        : #4a5257;
   --border      : rgba(16, 24, 36, .1);
@@ -370,7 +370,7 @@ img {
 }
 
 .qt-eyebrow.is-light>span:last-child {
-  background-image: linear-gradient(100deg, #fa510f 0%, rgba(250, 81, 15, .35) 100%);
+  background-image: linear-gradient(100deg, #099dfb 0%, rgba(15, 179, 250, 0.236) 100%);
 }
 
 .qt-eyebrow-plain {
@@ -1344,7 +1344,7 @@ a:hover .qt-learn-more svg {
   padding        : clamp(30px, 6vw, 80px);
   border-radius  : var(--radius);
   overflow       : hidden;
-  background     : radial-gradient(circle at 90% 10%, rgba(250, 81, 15, .35), transparent 45%), var(--secondary);
+  background     : radial-gradient(circle at 90% 10%, rgba(15, 187, 250, 0.35), transparent 45%), var(--secondary);
 }
 
 .qt-cta-box .qt-split {
@@ -4434,7 +4434,7 @@ p.qt-award-org {
 }
 
 .qt-contact-form .qt-form {
-  padding   : 0;
+  padding   : 20px;
   background: none;
   box-shadow: none;
 }

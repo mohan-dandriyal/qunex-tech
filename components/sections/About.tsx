@@ -5,14 +5,15 @@ import Link from "next/link";
 import { Particles } from "@/components/common/client";
 import { Eyebrow, Odometer, SplitTitle, reveal } from "@/components/common/motion";
 import { CtaBanner, IconCards, Steps, images } from "@/components/common/parts";
-import { Banner, CheckList } from "@/components/common/shared";
+import InnerPageBanner from "@/components/common/InnerPageBanner";
+import { CheckList } from "@/components/common/shared";
 
 export default function About() {
   const meta = pageMeta("/about");
   const { intro, mission, expertise } = AboutData;
   return (
     <>
-      <Banner title={meta.title} eyebrow={meta.eyebrow} image={meta.image} crumbs={[{ label: meta.title }]} />
+      <InnerPageBanner title={meta.title} eyebrow={meta.eyebrow} image={meta.image} crumbs={[{ label: meta.title }]} />
 
       {/* ABOUT INTRO */}
       <section className="qt-section qt-gradient">

@@ -11,11 +11,12 @@ import { Eyebrow, Odometer, SplitTitle, reveal } from "@/components/common/motio
 import { CtaBanner, Faq, IconCards, ItemIcon, Steps, images } from "@/components/common/parts";
 import Form from "@/components/common/Form";
 import TeamCard, { SocialLinks } from "@/components/common/TeamCard";
-import { Banner, CheckList, IntroFeature, SectionHead, Widget } from "@/components/common/shared";
+import InnerPageBanner from "@/components/common/InnerPageBanner";
+import { CheckList, IntroFeature, SectionHead, Widget } from "@/components/common/shared";
 
 function PageBanner({ path }: { path: string }) {
   const meta = pageMeta(path);
-  return <Banner title={meta.title} eyebrow={meta.eyebrow} image={meta.image} crumbs={[{ label: copy.shared.company, url: copy.links.about }, { label: meta.title }]} />;
+  return <InnerPageBanner title={meta.title} eyebrow={meta.eyebrow} image={meta.image} crumbs={[{ label: copy.shared.company, url: copy.links.about }, { label: meta.title }]} />;
 }
 
 /* ───────────────────────── WHY CHOOSE US ───────────────────────── */
@@ -231,7 +232,7 @@ export function JobDetail({ slug }: { slug: string }) {
   ];
   return (
     <>
-      <Banner title={job.title} eyebrow={`${job.department} · ${job.type}`} image={images.studio} crumbs={[{ label: copy.shared.careers, url: copy.links.careers }, { label: job.title }]} />
+      <InnerPageBanner title={job.title} eyebrow={`${job.department} · ${job.type}`} image={images.studio} crumbs={[{ label: copy.shared.careers, url: copy.links.careers }, { label: job.title }]} />
       <section className="qt-section qt-gradient">
         <div className="qt-container qt-detail-layout is-right">
           <article className="qt-detail-body">
@@ -297,7 +298,7 @@ export function TeamDetail({ slug }: { slug: string }) {
   ];
   return (
     <>
-      <Banner title={member.name} eyebrow={member.role} image={images.studio} crumbs={[{ label: pageMeta("/team").title, url: copy.links.team }, { label: member.name }]} />
+      <InnerPageBanner title={member.name} eyebrow={member.role} image={images.studio} crumbs={[{ label: pageMeta("/team").title, url: copy.links.team }, { label: member.name }]} />
 
       <section className="qt-section qt-gradient">
         <div className="qt-container qt-profile">

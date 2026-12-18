@@ -8,12 +8,13 @@ import { LuArrowRight, LuArrowUpRight } from "react-icons/lu";
 import { Particles } from "@/components/common/client";
 import { Eyebrow, Odometer, SplitTitle, reveal } from "@/components/common/motion";
 import { CtaBanner, Faq, ItemIcon, Steps, images } from "@/components/common/parts";
-import { Banner, CheckList, HelpBox, QaList, SectionHead, ServiceMenu } from "@/components/common/shared";
+import InnerPageBanner from "@/components/common/InnerPageBanner";
+import { CheckList, HelpBox, QaList, SectionHead, ServiceMenu } from "@/components/common/shared";
 
 export function ServicesList() {
   return (
     <>
-      <Banner title={pageMeta("/services").title} eyebrow={pageMeta("/services").eyebrow} image={pageMeta("/services").image} crumbs={[{ label: copy.shared.services }]} />
+      <InnerPageBanner title={pageMeta("/services").title} eyebrow={pageMeta("/services").eyebrow} image={pageMeta("/services").image} crumbs={[{ label: copy.shared.services }]} />
 
       {/* ABOUT */}
       <section className="qt-section qt-gradient">
@@ -97,7 +98,7 @@ export function ServiceDetail({ slug }: { slug: string }) {
   const related = ProjectsData.projects.filter((project) => project.service === slug);
   return (
     <>
-      <Banner title={service.title} eyebrow={service.tagline} image={service.image} crumbs={[{ label: copy.shared.services, url: copy.links.services }, { label: service.title }]} />
+      <InnerPageBanner title={service.title} eyebrow={service.tagline} image={service.image} crumbs={[{ label: copy.shared.services, url: copy.links.services }, { label: service.title }]} />
 
       <section className="qt-section qt-gradient">
         <div className="qt-container qt-detail-layout">

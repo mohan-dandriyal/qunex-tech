@@ -48,7 +48,7 @@ export default function Form({ mode, copy, services, email, roles, role }: Props
   );
 
   return (
-    <form onSubmit={submit} className="qt-form">
+    <form onSubmit={submit} className="qt-form mt-20 pt-20">
       <label>{labels.name}<input name="name" autoComplete="name" required maxLength={120} /></label>
       <label>{labels.email}<input type="email" name="email" autoComplete="email" required maxLength={254} /></label>
       <label><span>{labels.phone} <small>({labels.optional})</small></span><input type="tel" name="phone" autoComplete="tel" maxLength={30} /></label>

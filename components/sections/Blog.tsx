@@ -8,13 +8,14 @@ import { LuArrowLeft, LuArrowRight, LuClock, LuFolder, LuQuote } from "react-ico
 const { posts } = ArticlesData;
 import { reveal } from "@/components/common/motion";
 import { CtaBanner, images } from "@/components/common/parts";
-import { Banner, CheckList, HelpBox, SectionHead, Tags, Widget } from "@/components/common/shared";
+import InnerPageBanner from "@/components/common/InnerPageBanner";
+import { CheckList, HelpBox, SectionHead, Tags, Widget } from "@/components/common/shared";
 import BlogBrowser from "./BlogBrowser";
 
 export function BlogList() {
   return (
     <>
-      <Banner title={pageMeta("/blog").title} eyebrow={pageMeta("/blog").eyebrow} image={pageMeta("/blog").image} crumbs={[{ label: copy.shared.blog }]} />
+      <InnerPageBanner title={pageMeta("/blog").title} eyebrow={pageMeta("/blog").eyebrow} image={pageMeta("/blog").image} crumbs={[{ label: copy.shared.blog }]} />
       <section className="qt-section qt-gradient">
         <div className="qt-container">
           <BlogBrowser posts={posts} categories={postCategories} labels={{
@@ -47,7 +48,7 @@ export function BlogDetail({ slug }: { slug: string }) {
   const related = posts.filter((entry) => entry.slug !== slug).slice(0, 3);
   return (
     <>
-      <Banner title={copy.blog.blogDetails} eyebrow={post.category} image={post.image} crumbs={[{ label: copy.shared.blog, url: copy.links.blog }, { label: post.category }]} />
+      <InnerPageBanner title={copy.blog.blogDetails} eyebrow={post.category} image={post.image} crumbs={[{ label: copy.shared.blog, url: copy.links.blog }, { label: post.category }]} />
 
       <section className="qt-section qt-gradient">
         <div className="qt-container qt-detail-layout is-right">

@@ -8,11 +8,12 @@ import { Particles } from "@/components/common/client";
 import { Eyebrow, SplitTitle, reveal } from "@/components/common/motion";
 import { CtaBanner, Faq, IconCards, ItemIcon, Steps, images } from "@/components/common/parts";
 import Form from "@/components/common/Form";
-import { Banner, HelpBox, SectionHead, Widget } from "@/components/common/shared";
+import InnerPageBanner from "@/components/common/InnerPageBanner";
+import { HelpBox, SectionHead, Widget } from "@/components/common/shared";
 
 function PageBanner({ path, parent }: { path: string; parent?: { label: string; url: string } }) {
   const meta = pageMeta(path);
-  return <Banner title={meta.title} eyebrow={meta.eyebrow} image={meta.image} crumbs={[...(parent ? [parent] : []), { label: meta.title }]} />;
+  return <InnerPageBanner title={meta.title} eyebrow={meta.eyebrow} image={meta.image} crumbs={[...(parent ? [parent] : []), { label: meta.title }]} />;
 }
 
 /** Address / phone / email / hours cards. */

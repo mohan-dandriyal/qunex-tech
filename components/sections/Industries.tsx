@@ -8,14 +8,15 @@ import { LuArrowRight, LuArrowUpRight, LuCircleAlert } from "react-icons/lu";
 import { Particles } from "@/components/common/client";
 import { Eyebrow, SplitTitle, reveal } from "@/components/common/motion";
 import { CtaBanner, ItemIcon, Steps, images } from "@/components/common/parts";
-import { Banner, HelpBox, SectionHead, Widget } from "@/components/common/shared";
+import InnerPageBanner from "@/components/common/InnerPageBanner";
+import { HelpBox, SectionHead, Widget } from "@/components/common/shared";
 
 export function IndustriesList() {
   const meta = pageMeta("/industries");
   const intro = IndustriesIntroData;
   return (
     <>
-      <Banner title={meta.title} eyebrow={meta.eyebrow} image={meta.image} crumbs={[{ label: meta.title }]} />
+      <InnerPageBanner title={meta.title} eyebrow={meta.eyebrow} image={meta.image} crumbs={[{ label: meta.title }]} />
       <section className="qt-section qt-gradient">
         <div className="qt-container">
           <div className="qt-about-head">
@@ -65,7 +66,7 @@ export function IndustryDetail({ slug }: { slug: string }) {
   const services = ServicesData.services.filter((service) => industry.services.includes(service.slug));
   return (
     <>
-      <Banner title={industry.title} eyebrow={copy.shared.industries} image={industry.image} crumbs={[{ label: copy.shared.industries, url: copy.links.industries }, { label: industry.title }]} />
+      <InnerPageBanner title={industry.title} eyebrow={copy.shared.industries} image={industry.image} crumbs={[{ label: copy.shared.industries, url: copy.links.industries }, { label: industry.title }]} />
       <section className="qt-section qt-gradient">
         <div className="qt-container qt-detail-layout">
           <aside className="qt-sidebar">
